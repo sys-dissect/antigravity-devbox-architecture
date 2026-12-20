@@ -16,7 +16,6 @@ PATTERNS=(
   'sk-[A-Za-z0-9]{20,}'
   'xox[baprs]-[A-Za-z0-9-]{10,}'
   'Authorization:[[:space:]]*(Bearer|Basic)[[:space:]]+[A-Za-z0-9._~+/-]{12,}'
-  '/opt/antigravity/tokens/'
 )
 
 FAILED=0
@@ -32,6 +31,18 @@ for pat in "${PATTERNS[@]}"; do
     fi
   done <<< "${FILES}"
 done
+
+# Token-path literal: enforced in data/ only; documentation may reference the
+# placeholder path /opt/antigravity/tokens/<plugin>/access_token.
+while IFS= read -r file; do
+  [[ -f "${file}" ]] || continue
+  case "${file}" in data/*) ;; *) continue;; esac
+  if grep -nF -- '/opt/antigravity/tokens/' "${file}" >/dev/null 2>&1; then
+    echo "MATCH [/opt/antigravity/tokens/] in ${file}:"
+    grep -nF -- '/opt/antigravity/tokens/' "${file}" | head -n 5
+    FAILED=1
+  fi
+done <<< "${FILES}"
 
 if [[ "${FAILED}" -ne 0 ]]; then
   echo "SCRUB CHECK FAILED"
