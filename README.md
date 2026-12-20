@@ -8,6 +8,16 @@ Incremental empirical profile of the user-space runtime environment in the Antig
 
 > **Scope:** Standard, read-only user-space system inspection and reproducible measurements. This repository intentionally does **not** dump full environment variables, credentials/tokens, PID 1/harness internals, or contents of `/.vm/virtiofs` or `/mnt/disks/*`. See [`METHODOLOGY.md`](METHODOLOGY.md) for provenance grading, exclusions, and caveats.
 
+## Key Findings (TL;DR)
+
+- Cloud Hypervisor (KVM) with 8 Virtio-PCI devices, 4 vCPU Skylake-SP (AVX-512), 15.6 GiB RAM + 8 GiB swap.
+- Immutable `pmem0` `erofs` DAX lower rootfs; benign boot `dax_insert_entry` `WARN_ON` on `6.18.65`.
+- `cmdlauncher.slice` cgroup v2 memory cap (~15.14 GiB), enforced by the static musl `cmdlauncher` wrapper enrolling itself before exec.
+- Open IPv4 egress (no IPv6); 8/8 direct public TLS 1.3 chains despite `jules-rootCA.crt` (EC P-384, no `nameConstraints`) in the system bundle.
+- Docker `overlayfs` (`runc 1.5.3`) works out of the box; unprivileged `user_ns` works.
+- Plugin-brokered `gcloud-wrapper` auth guard blocks terminal login; `agy-browser-companion-wrapper` preview is gateway-peer-allowlisted and view-only by default.
+- Guest is wide open by design (passwordless sudo, docker group, no seccomp/AppArmor, KASLR off); the VM boundary is the security boundary.
+
 ## Documentation Index
 
 - [`COMPARISON_JULES.md`](COMPARISON_JULES.md) — Full side-by-side delta vs. `sys-dissect/google-jules-sandbox-architecture` (`5b78e8b`)
@@ -26,6 +36,7 @@ antigravity-devbox-architecture/
 ├── COMPARISON_JULES.md             # Full side-by-side delta vs. google-jules-sandbox-architecture
 ├── COMPARISON_TOOLCHAINS.md        # Version-by-version toolchain diff vs. Jules
 ├── COMPARISON_MATRIX.md            # Cross-platform matrix vs. sys-dissect siblings
+├── BINARIES.md                     # Guest binaries appendix & operator follow-up checks
 ├── DEFENSIVE_REVIEW.md             # Defensive posture review & hardening recipe
 ├── METHODOLOGY.md                  # Provenance grading, exclusions, caveats & scrubbing
 ├── CITATION.cff
@@ -823,11 +834,11 @@ Reproduce:
 - [`COMPARISON_MATRIX.md`](COMPARISON_MATRIX.md) — Cross-platform matrix vs. all 8 `sys-dissect` sibling teardowns
 - [`DEFENSIVE_REVIEW.md`](DEFENSIVE_REVIEW.md) — Evidence-graded defensive review & inner-container hardening recipe
 - [`METHODOLOGY.md`](METHODOLOGY.md) — Provenance rules, deliberate exclusions, limitations, and negative results
-- [`CITATION.cff`](CITATION.cff), [`LICENSE`](LICENSE) (MIT), and [`scripts/check_scrub.sh`](scripts/check_scrub.sh) (`SCRUB CHECK PASSED — 155 files scanned`)
+- [`CITATION.cff`](CITATION.cff), [`LICENSE`](LICENSE) (MIT), and [`scripts/check_scrub.sh`](scripts/check_scrub.sh)
 
 ### Remaining Optional / `NOT MEASURED` Items
 - Cross-pause/resume continuity test (`date -u`, `/proc/uptime`, NTP skew before/after a live conversation pause).
-- Non-NULL `perf_event_open` and `open_by_handle_at` permission checks (Phase 9d returned `EFAULT` on `NULL` inputs).
+- Non-NULL `open_by_handle_at` permission check (Phase 9d returned `EFAULT` on `NULL` inputs; `perf_event_open` subsequently verified `EACCES`, see `BINARIES.md`).
 
 ## License & Cite This
 
