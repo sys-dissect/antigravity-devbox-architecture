@@ -228,7 +228,8 @@ int main(int argc, char **argv) {
         rng ^= rng >> 12; rng ^= rng << 25; rng ^= rng >> 27;
         off_t off = (off_t)((rng * 2685821657736338717ULL) % n_4k_sync) * 4096;
         b[0] = (uint8_t)i;
-        (void)pwrite(fd, buf, 4096, off);
+        ssize_t warm_wr = pwrite(fd, buf, 4096, off);
+        if (warm_wr < 0) { /* warm-up only; ignore */ }
         fdatasync(fd);
     }
     for (size_t i = 0; i < n_sync; i++) {
