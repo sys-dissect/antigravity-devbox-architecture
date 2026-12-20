@@ -215,6 +215,7 @@ static void emit_tmpfs_mmap(void) {
 
 /* ---------------- 3. Verify MADV_HUGEPAGE via /proc/self/smaps ---------------- */
 static void read_smaps_anon_huge(uintptr_t start, uintptr_t end, long *size_kb, long *rss_kb, long *thp_kb) {
+    (void)end;
     *size_kb = *rss_kb = *thp_kb = -1;
     FILE *f = fopen("/proc/self/smaps", "r");
     if (!f) return;
