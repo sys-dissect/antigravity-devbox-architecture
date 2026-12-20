@@ -16,7 +16,7 @@ Labels: `OBSERVED` (directly measured), `INFERRED` (deduced from observed artifa
 | **Hypervisor / VMM** | **AWS Firecracker** (`ACPI FIRECK` / `FCAT 20240119`) (`OBSERVED`) | **Cloud Hypervisor** (`DMI: Cloud Hypervisor / cloud-hypervisor`, `BIOS 0`) (`OBSERVED`) |
 | **Guest Bus Model** | **`pci=off`**, 4 fixed **Virtio-MMIO** (`0xc0001000–0xc0004000`) (`OBSERVED`) | **Virtio-PCI**, 8 devices (`vendor 0x1af4`) (`OBSERVED`) |
 | **Kernel** | `Linux 6.8.0 #1 SMP PREEMPT_DYNAMIC` (GCC `15.2.0`, built `2026-02-20`) (`OBSERVED`) | `Linux 6.18.65 #1-DevBox SMP PREEMPT_DYNAMIC` (GCC `16.2.0`, Binutils `2.46`, built `2026-11-23`) (`OBSERVED`) |
-| **Kernel Builder** | `feyu@feyu-encarta.c.googlers.com` (`OBSERVED`) | `devbox@devbox` (`OBSERVED`) |
+| **Kernel Builder** | `<redacted>@<host>.c.googlers.com` (`OBSERVED`) | `devbox@devbox` (`OBSERVED`) |
 | **Loadable Modules** | `# CONFIG_MODULES is not set` (monolithic) (`OBSERVED`) | `# CONFIG_MODULES is not set` (monolithic) (`OBSERVED`) |
 | **KASLR** | `# CONFIG_RANDOMIZE_BASE is not set` (`OBSERVED`) | `# CONFIG_RANDOMIZE_BASE is not set` (`OBSERVED`) |
 | **OS Base** | Ubuntu 24.04 OCI-minimized (`20260210.1`) (`OBSERVED`) | Ubuntu 24.04.5 LTS (`noble`) (`OBSERVED`) |
