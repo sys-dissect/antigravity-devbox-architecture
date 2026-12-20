@@ -18,7 +18,7 @@ Binds browser preview `0.0.0.0:18090`, peer-allowlisted to gateway `192.168.0.1`
 ## gcloud-wrapper
 Consumer-auth guard, sentinel-gated (`/etc/antigravity/gcloud-auth-guard.enabled`). Blocks manual `auth login`, service-account activation, credential-file override, direct access-token env, and flags-file. Accepts only Antigravity-managed token files under `/opt/antigravity/tokens/<plugin>/access_token` with plugin-ID allowlist. Terminal gcloud auth is deliberately brokered through plugins.
 
-## Terminal follow-up checks (2026-12-20, operator-run)
+## Terminal follow-up checks — OBSERVED (operator terminal check, unscripted — no raw artifact in data/raw/)
 - Passwordless sudo verified: `sudo -n true` rc=0.
 - `jules-rootCA.crt`: EC P-384, CA:TRUE, Certificate/CRL Sign, **no nameConstraints extension**; SHA-256 `08:DD:25:66:3A:10:57:5E:CD:E8:2A:14:E1:E9:49:A3:45:29:CE:54:A9:15:C3:10:D7:51:65:CA:78:1B:69:03`.
 - CA wired into SDK runtimes via env names: `AWS_CA_BUNDLE`, `NODE_EXTRA_CA_CERTS`, `REQUESTS_CA_BUNDLE`, `SSL_CERT_FILE`, `GRPC_DEFAULT_SSL_ROOTS_FILE_PATH`, `PIP_CERT`.
