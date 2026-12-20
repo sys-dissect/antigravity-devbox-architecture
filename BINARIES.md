@@ -28,3 +28,5 @@ Consumer-auth guard, sentinel-gated (`/etc/antigravity/gcloud-auth-guard.enabled
 - Balloon never inflated: `nr_balloon_pages 0`, inflate/deflate 0.
 - CPU steal negligible idle and under 4-core load (+9 ticks/10s).
 - Region not measured in-guest: timezone `Etc/UTC`, no region artifact observed.
+- Kernel builder string is `devbox@devbox` (GCC 16.2.0); the Jules-image builder identifier does not appear in this image's kernel or in `/opt`, `/usr/local`, `/etc` (grep, operator terminal check).
+- Terminal access path: host → vsock port 10022 → `/.vm/bin/vsock-ssh-listener` → per-connection `/.vm/bin/dropbear -i` (inetd mode, host key `/.vm/etc/host_key`, `-s` no password auth, `-vv` via kernel cmdline `jules.dropbear-flags=-vv`). No guest TCP listener; `SSH_CONNECTION` is synthetic loopback. Static IP and `console=hvc0` are baked into kernel cmdline.
