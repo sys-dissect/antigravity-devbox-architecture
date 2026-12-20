@@ -1,0 +1,33 @@
+{
+  "tcp_443_example_com": {
+    "ok": true,
+    "latency_ms": 3.04
+  },
+  "tcp_80_example_com": {
+    "ok": true,
+    "latency_ms": 3.06
+  },
+  "udp_53_1_1_1_1": {
+    "ok": true,
+    "bytes": 61,
+    "from": "1.1.1.1",
+    "latency_ms": 2.91
+  },
+  "tcp_53_1_1_1_1": {
+    "ok": true,
+    "bytes": 61,
+    "latency_ms": 4.16
+  },
+  "udp_123_time_cloudflare_com": {
+    "ok": true,
+    "bytes": 48,
+    "from": "162.159.200.1",
+    "latency_ms": 5.62
+  },
+  "tcp_443_ipv6_example_com": {
+    "ok": false,
+    "errno": 101,
+    "error": "[Errno 101] Network is unreachable",
+    "latency_ms": 0.13
+  }
+}

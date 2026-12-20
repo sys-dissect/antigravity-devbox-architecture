@@ -1,0 +1,19 @@
+gather_data_sampling	Not affected
+ghostwrite	Not affected
+indirect_target_selection	Mitigation: Aligned branch/return thunks
+itlb_multihit	Not affected
+l1tf	Mitigation: PTE Inversion
+mds	Mitigation: Clear CPU buffers; SMT Host state unknown
+meltdown	Mitigation: PTI
+mmio_stale_data	Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown
+old_microcode	Not affected
+reg_file_data_sampling	Not affected
+retbleed	Mitigation: IBRS
+spec_rstack_overflow	Not affected
+spec_store_bypass	Mitigation: Speculative Store Bypass disabled via prctl
+spectre_v1	Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+spectre_v2	Mitigation: IBRS; IBPB: conditional; STIBP: disabled; RSB filling; PBRSB-eIBRS: Not affected; BHI: SW loop, KVM: SW loop
+srbds	Not affected
+tsa	Not affected
+tsx_async_abort	Mitigation: Clear CPU buffers; SMT Host state unknown
+vmscape	Not affected

@@ -1,0 +1,185 @@
+depth=2 C = BE, O = GlobalSign nv-sa, CN = GlobalSign Root R46
+verify return:1
+depth=1 C = BE, O = GlobalSign nv-sa, CN = GlobalSign Atlas R46 DV TLS CA 2026 Q4
+verify return:1
+depth=0 CN = pypi.org
+verify return:1
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:CN = pypi.org
+   i:C = BE, O = GlobalSign nv-sa, CN = GlobalSign Atlas R46 DV TLS CA 2026 Q4
+   a:PKEY: rsaEncryption, 2048 (bit); sigalg: RSA-SHA256
+   v:NotBefore: Dec 15 04:38:57 2026 GMT; NotAfter: Jul  2 03:38:57 2027 GMT
+-----BEGIN CERTIFICATE-----
+MIIHejCCBWKgAwIBAgIQAU8TGDOqc4/t7/3QRSdb0DANBgkqhkiG9w0BAQsFADBZ
+MQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEvMC0GA1UE
+AxMmR2xvYmFsU2lnbiBBdGxhcyBSNDYgRFYgVExTIENBIDIwMjYgUTQwHhcNMjYx
+MjE1MDQzODU3WhcNMjcwNzAyMDMzODU3WjATMREwDwYDVQQDDAhweXBpLm9yZzCC
+ASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMHJPBycIo69o7S6eDmxTdfa
+tjGywNv/9FkNTcemz6EA8EQ9EzNBiI/0u+MmGh2I2Z0kj4JOMv2p6ubJvboowje4
+U4xPPYtirxIro7kjfJL0k1zRHAFydL7Btd5YkPuFc64VdSuGlBYYNdCr7PSthwRr
+/xhQTfG2C5HjP5nIHinW7PIOFrWTHd5MqkD6tBnNbvjqskoFiaoyetKEfNvStU4+
+4ctOzEFTgN3ydi3P5FaM50WwPTg+iS9IEIqbLQJMEjQ/ZBySRgHzIa1op93+Q+5M
+7HQrN+ICDFd2aQYjv+KoRjuFNfSJOeYCmSD83BoNOtW923EC/kmv+vfCufL31zEC
+AwEAAaOCA4IwggN+MD4GA1UdEQQ3MDWCCHB5cGkub3JnggoqLnB5cGkub3Jnggx3
+d3cucHlwaS5vcmeCD2RvbmF0ZS5weXBpLm9yZzAOBgNVHQ8BAf8EBAMCBaAwEwYD
+VR0lBAwwCgYIKwYBBQUHAwEwHQYDVR0OBBYEFD2oZ7PTGiGOo8V80bkOtg5dLVon
+MFcGA1UdIARQME4wCAYGZ4EMAQIBMEIGCisGAQQBoDIKAQMwNDAyBggrBgEFBQcC
+ARYmaHR0cHM6Ly93d3cuZ2xvYmFsc2lnbi5jb20vcmVwb3NpdG9yeS8wDAYDVR0T
+AQH/BAIwADCBoAYIKwYBBQUHAQEEgZMwgZAwQQYIKwYBBQUHMAGGNWh0dHA6Ly9v
+Y3NwLmdsb2JhbHNpZ24uY29tL2NhL2dzYXRsYXNyNDZkdnRsc2NhMjAyNnE0MEsG
+CCsGAQUFBzAChj9odHRwOi8vc2VjdXJlLmdsb2JhbHNpZ24uY29tL2NhY2VydC9n
+c2F0bGFzcjQ2ZHZ0bHNjYTIwMjZxNC5jcnQwHwYDVR0jBBgwFoAUz+XHuVTAXHse
+prvcn2JXNNbWrIswSQYDVR0fBEIwQDA+oDygOoY4aHR0cDovL2NybC5nbG9iYWxz
+aWduLmNvbS9jYS9nc2F0bGFzcjQ2ZHZ0bHNjYTIwMjZxNC5jcmwwggGABgorBgEE
+AdZ5AgQCBIIBcASCAWwBagB2AExj3JjlnB2riPYeij3ero+rRKM3e1+blMP7oZz8
+wb4mAAABonf/I58AAAQDAEcwRQIhAKqd11uuqQm2y7Xky/dA+DGjuKSxwmgTP7IS
+l0jfctmGAiAJy1xltDAC4cVPldLwnIQjPhG/HTKlw+LlQeXPMF6MlgB3AB+w+Kkt
+it2hIXdsBeKqLhW6y8YrZTk2lVdqqrUuEdEdAAABonf/JHIAAAQDAEgwRgIhAOeM
+f2z3Dn162GLittsgqYsT5KWwATjWQMmfk0K/pHa4AiEA0Udzok+/Z/i+TdelThPa
+OCnbMwzjSjxtwvFEqtLu/1QAdwA3qgfMIW8ubZGccJ0k2PcxsA8rFHxiHMCRpfoa
+hNgW3QAAAaJ3/yUNAAAEAwBIMEYCIQDVa58CkY26crL1jNYx1gLg0Z8OUG8piM9+
+1/a90ASMjQIhANWLIeTFudhZ0yVpu+pu8a5O8N3+GiAf8HUFXzMvGxoZMA0GCSqG
+SIb3DQEBCwUAA4ICAQA8x9UMQ59FIKKNG9rgmeWEj0zS+02AaOeimpEyY0iG6heE
+gSzdBrC28ernCg6IPD6SQsqeJBq0qhvuiq34jz/QOwL3+J+46pxFFgxfZ5TYS5WM
+KjvSoV2wiUmJJmhVYukh4h3ZFBR7R/kZetYlNQppyUiwNNA/uGFIJEMCrNEZ/1+m
+iTQhh6l5AniVskOx6geRSligPCo79DwvQCYEccosGa0V3xp0o9yy61yaXm/5Cbci
+J4xnNoRKN7pkoGWD2eaYo3sNkh4u+zj53dUEpWNr3VqESYRcWoXOqew6G0M37/sd
+c41xeusZNurr5gUlO7/Vf1Gh04CSIaI6DK4FFDJdgFWLY+/JI1lgll7LVmnE2FFh
+ws1SwGD/lN3rJu6NCiw8VlXxjuwiquwR4rDxOuZbdUe18d1K/39tVMhiNAn0XUkd
+m8QBvrZfQNmrDSAh4tjRe5XUuGKgzq2KU0C6Vy+Fqla5YChy0dypq5hQA5Ln/TKJ
+E9KvzopL4stxtpmLycfVEjRG8Q2T8FCAeWP9iPwkRlMISoLrlsQyKNe4PdqfN030
+fydPi5ABo1tpNh369XLXxrQluNIKTWYGt8sJ80bb8ib8v6hBTIPJyz7Prgrzy4vT
+9DkfCCM2hwi9nMFEink1+U2GrVf7OeEYhaH0XC8U221nlRVilFIC6AJbQdPaZw==
+-----END CERTIFICATE-----
+ 1 s:C = BE, O = GlobalSign nv-sa, CN = GlobalSign Atlas R46 DV TLS CA 2026 Q4
+   i:C = BE, O = GlobalSign nv-sa, CN = GlobalSign Root R46
+   a:PKEY: rsaEncryption, 4096 (bit); sigalg: RSA-SHA384
+   v:NotBefore: Jul 22 03:27:05 2026 GMT; NotAfter: Jul 21 12:00:00 2028 GMT
+-----BEGIN CERTIFICATE-----
+MIIGgTCCBGmgAwIBAgIRAIZD5SBsistWvXGR10GnEOAwDQYJKoZIhvcNAQEMBQAw
+RjELMAkGA1UEBhMCQkUxGTAXBgNVBAoTEEdsb2JhbFNpZ24gbnYtc2ExHDAaBgNV
+BAMTE0dsb2JhbFNpZ24gUm9vdCBSNDYwHhcNMjYwNzIyMDMyNzA1WhcNMjgwNzIx
+MTIwMDAwWjBZMQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1z
+YTEvMC0GA1UEAxMmR2xvYmFsU2lnbiBBdGxhcyBSNDYgRFYgVExTIENBIDIwMjYg
+UTQwggIiMA0GCSqGSIb3DQEBAQUAA4ICDwAwggIKAoICAQChGaK73cqQiEFIvXPP
+mWcp9ZTHvNc94oFPmupSGpLFxPu4WfNibEdq+Yga7jlKd74jfmP3Dvt3G2ThfN2p
+fZIMylK90J+m3KXIHs38c+4mozLRmlgeZuSqsFmlZ23VszZXWm6UE+mryxnvhYCm
+ZDhXACu3U6Dd2EJX2f0FMuQPklhGbRZ4zvGd0dYwEuYfSQJfptAs8J1QEqUQ0c2M
+vFe9rmsVOsPkVOsgexc8K6JP8HwjFSdEztkRKbnUysBMZ1obMv3lU0S+0aNLE0iN
+8YSIKD4P/AAAjzZmCsl+3Ft0dtZ3gEoAPsM8sIELYAPp5NLfGonO7hlk7/kuvTGK
+/34Ge5RqIVaRxDTJULK81e6a4bdD5Hf0qVcqoLBSloF//Bo3KTyKyg1PgDn77IVQ
+Njr2CI1dirLJyZtoOSYEx6MzeyOKdg1qMlb+SMwjcIW/NT/AUu6t4/dJ7PN9cicx
+9Xb+gX/H4r36iGykefoMLseM6ruBkGMK/Jbo2amooA+AQKzOugSLEayy45FLplV5
+mPeIr4yxY0YNxs5gl4Gob1Yu4tPgYqFGl4oO3W4hpCF8I/0hfP2BVgbAiVXXWJcy
+H65Bp+A2uDqR7CkL0esqtItl9NuOJ0xeJgdL5g3rT5gBSwemF9EfxJGthijIwYUs
+lSKnBZe8IEMJFsCYeh5/EmxZswIDAQABo4IBVTCCAVEwDgYDVR0PAQH/BAQDAgGG
+MBMGA1UdJQQMMAoGCCsGAQUFBwMBMBIGA1UdEwEB/wQIMAYBAf8CAQAwHQYDVR0O
+BBYEFM/lx7lUwFx7Hqa73J9iVzTW1qyLMB8GA1UdIwQYMBaAFANcq3OBh6jMsKbV
+lOI2lkn/BZksMHsGCCsGAQUFBwEBBG8wbTAuBggrBgEFBQcwAYYiaHR0cDovL29j
+c3AuZ2xvYmFsc2lnbi5jb20vcm9vdHI0NjA7BggrBgEFBQcwAoYvaHR0cDovL3Nl
+Y3VyZS5nbG9iYWxzaWduLmNvbS9jYWNlcnQvcm9vdHI0Ni5jcnQwNgYDVR0fBC8w
+LTAroCmgJ4YlaHR0cDovL2NybC5nbG9iYWxzaWduLmNvbS9yb290cjQ2LmNybDAh
+BgNVHSAEGjAYMAgGBmeBDAECATAMBgorBgEEAaAyCgEDMA0GCSqGSIb3DQEBDAUA
+A4ICAQBEXktLrGPS1sni+BNPnSq6GFXWZKf1DAs3Y9d7+ga6pZ9e26gJ1fvc50Wv
+jcYTsOO0zZDDB/72fPTVVMYaRiK+G1wJdsU+NwFeD/uYDIwLaC59fJTfevpM9Mkq
+At8+u5vWjLk3pjqcJeEt+qyWwVumCzyhqlQjGg8O6Rpc4QufpZ7Y6REWcWm2nO/z
+EBtXSFTbOJ6VThg0uCxqvuhgnW7eHS3deyjxYTcYguihXL6H43XNrPfow234cd3u
+zmwU3qs0Y8kUL49nbvxjtXsmCmsh0xhcBYIH90jcIffYD4SXrnBSqQcKM6skVuvb
+l/b2E1TEAoAYGQH9JKi0rTkvejOc2WepWf5uoWRY8oKVdMrugRmtJF5769TAgffB
+ADjF66xtbBjFwe7vy8TSZd2C9WZXJqq34lhqzDZvB1Jofk9H+tNIkuLrkAy9VUZo
+DUolhpyWCgLfFC+esp8fq+2quiVkkvvmeyvYgvP0qXnChH6AGL7zbqSarJ+yMqiy
+Ok2067Z+mKTtHLdEyJJyNegjEPOLbEOGvnDuS32BzZegSsMiRDj+rzgpw+umZCjB
+6bL9dDZm69VMgooiXtTk3jsv/8IEgyN+PWtkwbmb4G4PKBhZQoha0JDMKvhjk08V
+avPRjf8da/PgVZzQay61V8Ux4iFNR4E6nztui2YqLW5P2qul9A==
+-----END CERTIFICATE-----
+ 2 s:C = BE, O = GlobalSign nv-sa, CN = GlobalSign Root R46
+   i:OU = GlobalSign Root CA - R3, O = GlobalSign, CN = GlobalSign
+   a:PKEY: rsaEncryption, 4096 (bit); sigalg: RSA-SHA384
+   v:NotBefore: Nov 20 00:00:00 2019 GMT; NotAfter: Mar 18 00:00:00 2029 GMT
+-----BEGIN CERTIFICATE-----
+MIIFRDCCBCygAwIBAgIQdai62Hj4rzBfct0cEUDfOjANBgkqhkiG9w0BAQwFADBM
+MSAwHgYDVQQLExdHbG9iYWxTaWduIFJvb3QgQ0EgLSBSMzETMBEGA1UEChMKR2xv
+YmFsU2lnbjETMBEGA1UEAxMKR2xvYmFsU2lnbjAeFw0xOTExMjAwMDAwMDBaFw0y
+OTAzMTgwMDAwMDBaMEYxCzAJBgNVBAYTAkJFMRkwFwYDVQQKExBHbG9iYWxTaWdu
+IG52LXNhMRwwGgYDVQQDExNHbG9iYWxTaWduIFJvb3QgUjQ2MIICIjANBgkqhkiG
+9w0BAQEFAAOCAg8AMIICCgKCAgEArKx0MuizZeW67UMmHaaJDUW6KYiypB1j3dPB
+LAlXiTmhVelnNHcMbuRVHVIl0hNrXuEdqbd9iTJfDZ6fLHpjYEAfprC2eI+ZVJYI
+WK7kBrxiBQIWv6+oIwO2lA+8bmzCy9Wmuwzp9sEC+yHeZt0Xq3RC7/B0LyX06mtV
+W5Dbnd9ehwpA+60Za/v3ymCI3trBj9au1X/UPIPu1xZMg0UzayfQhtAcLWvzq33x
+han1KNKt7/OESxyH/BOjOnKiWhEr1idxJ+2BLW1mgZKHtBtYesw/CvpGT014XPgr
+SOMEhMtd9rRqs2X8Qp5RJiMgyz0U+YHtZRYATxpkl2YIz4x74yvAnfkU8hvxVmoW
+vyyFhc14OJrrQmoCNBiDF06UVvi2grXzlt09875/IHc+exkjayzUcnNDV33g+Ndp
+Txc2BPnAkGA3Rd7mDNh0ja6com10XUK+BvXZZG4CEKyJsEw7B01AfiTFipiCeY6k
+p4IgjSP6J3HJ38ZBdKBN9pEW3EaMXyljMVlxDNhvwrYyffvmXVOmfhX8u3V8Xez4
+9hcc7MdrGcvze/ArB6XZbHlUdmydHKZuDul5DKgjaqPfGzAxn7FUe/5qy2aq3GXQ
+op5Kmgcha4GP28RZ+t4iwASc46pbNpPoPb16oZ0LdrELx539z5ioBsL4KqOhg6C3
+JXKlAuMCAwEAAaOCASYwggEiMA4GA1UdDwEB/wQEAwIBhjAPBgNVHRMBAf8EBTAD
+AQH/MB0GA1UdDgQWBBQDXKtzgYeozLCm1ZTiNpZJ/wWZLDAfBgNVHSMEGDAWgBSP
+8Et/qC5FJK5NUPpjmove4t0bvDA+BggrBgEFBQcBAQQyMDAwLgYIKwYBBQUHMAGG
+Imh0dHA6Ly9vY3NwMi5nbG9iYWxzaWduLmNvbS9yb290cjMwNgYDVR0fBC8wLTAr
+oCmgJ4YlaHR0cDovL2NybC5nbG9iYWxzaWduLmNvbS9yb290LXIzLmNybDBHBgNV
+HSAEQDA+MDwGBFUdIAAwNDAyBggrBgEFBQcCARYmaHR0cHM6Ly93d3cuZ2xvYmFs
+c2lnbi5jb20vcmVwb3NpdG9yeS8wDQYJKoZIhvcNAQEMBQADggEBAGBD9cJLVP2v
+gPSlomstHU38guKTe4ELEFOnM9OnuzK2HlzmgVSPdf4Go7r8FZt4+d8lVs7JPt2z
+THYK/cA1f/DYT56clWZO972GbvjOwmHop4LqAe902mRBxEo966EFsaBqwk8zzexW
+nPZ29CXHc3doU0wXhIPzch5d18Mp4y1RRjybOODc89QJSBataMU9rIHNTF6rePxw
+gL4/k/zrGiCRCRJ+iblTL/WIhm0ENfNJMTxlbMHxPYH4aiHarVBXpXPkiZ/85knD
+XNcnTUTZKEtY6xJExiC+5IHDjdnWz/V2d8MkQx+o7TPbwgF/SVcYcp0GPJG6RkLD
+rkNz7Wn9gck=
+-----END CERTIFICATE-----
+---
+Server certificate
+subject=CN = pypi.org
+issuer=C = BE, O = GlobalSign nv-sa, CN = GlobalSign Atlas R46 DV TLS CA 2026 Q4
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: RSA-PSS
+Server Temp Key: X25519, 253 bits
+---
+SSL handshake has read 5493 bytes and written 374 bytes
+Verification: OK
+---
+New, TLSv1.3, Cipher is TLS_AES_128_GCM_SHA256
+Server public key is 2048 bit
+Secure Renegotiation IS NOT supported
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
+DONE
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_128_GCM_SHA256
+    Session-ID: 82857E53C6DC78260303D5B40F658341A0E3C763253C56B1C33653F8FF6222A5
+    Session-ID-ctx: 
+    Resumption PSK: 56A61A401BCC2522C6C603662CA96AE590EE399439C873A5C83422181C49722E
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 86400 (seconds)
+    TLS session ticket:
+    0000 - 1c 1a 85 5b c4 e3 ce 84-e7 d3 a1 25 64 b3 4c 1c   ...[.......%d.L.
+    0010 - 6b 56 5e 44 c1 37 de f2-eb c2 61 23 6d 21 bb b7   kV^D.7....a#m!..
+    0020 - 6e 25 fc 79 b7 fc 6a 72-77 79 bf 4f 13 5e a1 d6   n%.y..jrwy.O.^..
+    0030 - 5b e0 4d fd 0f ce 06 15-09 4f 18 9f 83 73 0c 96   [.M......O...s..
+    0040 - 71 7b d6 41 47 f6 f9 19-a7 50 0b 6b 56 ea 2a b1   q{.AG....P.kV.*.
+    0050 - 73 2b 36 cc 20 c4 d7 9f-c6 cb 19 23 7d b6 45 04   s+6. ......#}.E.
+    0060 - 1b f4 97 34 5f 11 9f e1-8c fc 22 48 a5 5f d6 8c   ...4_....."H._..
+    0070 - ff 1f b0 df da 0f 88 21-3d bc 4c 18 ad 00 a0 f4   .......!=.L.....
+    0080 - ab a3 ab 84 bf 33 e1 ed-69 2a 71 d0 33 fb db 55   .....3..i*q.3..U
+    0090 - 06 5f 55 09 ba 46 8d 27-21 b6 e8 1e 23 52 3b 08   ._U..F.'!...#R;.
+
+    Start Time: 1797792203
+    Timeout   : 7200 (sec)
+    Verify return code: 0 (ok)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK

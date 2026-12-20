@@ -1,0 +1,6 @@
+Filesystem        Inodes  IUsed                IFree IUse% Mounted on
+/dev/vda         6553600    458              6553142    1% /overlay
+overlay          6553600    458              6553142    1% /
+julesfs        200270880 100383            200170497    1% /.vm/virtiofs
+/dev/loop0             -      - 18446744073709485173     - /mnt/disks/gcloud
+/dev/loop1             -      - 18446744073709536759     - /mnt/disks/antigravity_plugins

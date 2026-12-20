@@ -1,0 +1,5 @@
+ls: cannot access '/dev/kvm': No such file or directory
+crw-rw-rw- 1 root root    10, 229 Dec 20 17:54 /dev/fuse
+crw-rw-rw- 1 root root    10, 200 Dec 20 17:54 /dev/net/tun
+crw-rw---- 1 root dialout  4,  64 Dec 20 17:54 /dev/ttyS0
+crw-rw-rw- 1 root root    10, 257 Dec 20 17:54 /dev/vsock

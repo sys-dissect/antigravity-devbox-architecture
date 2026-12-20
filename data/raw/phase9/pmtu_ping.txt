@@ -1,0 +1,15 @@
+=== ping -c 2 -W 2 -M do -s 1432 1.1.1.1 (1460B IP) ===
+PING 1.1.1.1 (1.1.1.1) 1432(1460) bytes of data.
+1440 bytes from 1.1.1.1: icmp_seq=1 ttl=60 time=2.18 ms
+1440 bytes from 1.1.1.1: icmp_seq=2 ttl=60 time=1.80 ms
+
+--- 1.1.1.1 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 1.796/1.989/2.183/0.193 ms
+=== ping -c 1 -W 2 -M do -s 1433 1.1.1.1 (1461B IP) ===
+PING 1.1.1.1 (1.1.1.1) 1433(1461) bytes of data.
+ping: local error: message too long, mtu=1460
+
+--- 1.1.1.1 ping statistics ---
+1 packets transmitted, 0 received, +1 errors, 100% packet loss, time 0ms
+

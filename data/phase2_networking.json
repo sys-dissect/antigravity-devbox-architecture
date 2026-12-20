@@ -1,0 +1,116 @@
+{
+  "phase": 2,
+  "topic": "networking",
+  "collected_at_utc": "2026-12-20T18:29:52.729365+00:00",
+  "interfaces": [
+    {
+      "ifname": "lo",
+      "operstate": "UNKNOWN",
+      "mtu": 65536,
+      "qdisc": "noqueue",
+      "link_type": "loopback",
+      "addresses": [
+        "127.0.0.1/8",
+        "::1/128"
+      ]
+    },
+    {
+      "ifname": "enp0s3",
+      "operstate": "UP",
+      "mtu": 1460,
+      "qdisc": "pfifo_fast",
+      "link_type": "ether",
+      "addresses": [
+        "192.168.0.2/30",
+        "fe80::ff:fe00:1/64"
+      ]
+    },
+    {
+      "ifname": "sit0",
+      "operstate": "DOWN",
+      "mtu": 1480,
+      "qdisc": "noop",
+      "link_type": "sit",
+      "addresses": []
+    }
+  ],
+  "routes_ipv4": [
+    {
+      "dst": "default",
+      "gateway": "192.168.0.1",
+      "dev": "enp0s3",
+      "flags": []
+    },
+    {
+      "dst": "192.168.0.0/30",
+      "dev": "enp0s3",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "192.168.0.2",
+      "flags": []
+    }
+  ],
+  "routes_ipv6_raw": "fe80::/64 dev enp0s3 proto kernel metric 256 pref medium\nmulticast ff00::/8 dev enp0s3 proto kernel metric 256 pref medium",
+  "resolv_conf": [
+    "nameserver 192.168.0.1"
+  ],
+  "hosts": [
+    "127.0.0.1\tlocalhost",
+    "192.168.0.1\tdevbox-gateway.internal",
+    "::1\tlocalhost ip6-localhost ip6-loopback",
+    "fe00::0\tip6-localnet",
+    "ff00::0\tip6-mcastprefix",
+    "ff02::1\tip6-allnodes",
+    "ff02::2\tip6-allrouters",
+    "192.168.0.2\tdevbox"
+  ],
+  "socket_summary_raw": "Total: 74\nTCP:   2 (estab 0, closed 0, orphaned 0, timewait 0)\n\nTransport Total     IP        IPv6\nRAW\t  0         0         0        \nUDP\t  2         2         0        \nTCP\t  2         2         0        \nINET\t  4         4         0        \nFRAG\t  0         0         0",
+  "sysctl": {
+    "net.ipv4.tcp_congestion_control": "cubic",
+    "net.ipv4.tcp_available_congestion_control": "reno cubic",
+    "net.ipv4.ip_local_port_range": "32768 60999",
+    "net.ipv4.ip_forward": "0",
+    "net.ipv4.tcp_rmem": "4096 131072 33554432",
+    "net.ipv4.tcp_wmem": "4096 16384 4194304",
+    "net.ipv4.tcp_fastopen": "1",
+    "net.core.default_qdisc": "fq_codel",
+    "net.core.rmem_default": "212992",
+    "net.core.rmem_max": "4194304",
+    "net.core.wmem_default": "212992",
+    "net.core.wmem_max": "4194304",
+    "net.core.somaxconn": "4096"
+  },
+  "outbound_https_check": {
+    "url": "https://example.com",
+    "exit_code": 0,
+    "http_code": 200,
+    "ssl_verify_result": 0,
+    "http_version": "2",
+    "remote_ip": "104.20.23.154",
+    "remote_port": 443,
+    "time_namelookup_s": 0.009518,
+    "time_connect_s": 0.015772,
+    "time_appconnect_s": 0.069076,
+    "time_starttransfer_s": 0.077793,
+    "time_total_s": 0.078023
+  },
+  "loopback_benchmark": {
+    "rtt_tcp_nodelay_1b": {
+      "iterations": 1000,
+      "min_us": 37.41,
+      "p50_us": 54.33,
+      "p95_us": 89.97,
+      "p99_us": 132.91,
+      "max_us": 238.03,
+      "mean_us": 59.31
+    },
+    "throughput_tcp_stream": {
+      "total_mib": 512,
+      "chunk_kib": 64,
+      "bytes_transferred": 536870912,
+      "elapsed_s": 0.3029,
+      "throughput_gib_s": 1.65,
+      "throughput_gbps": 14.18
+    }
+  }
+}

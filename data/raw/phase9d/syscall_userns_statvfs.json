@@ -1,0 +1,84 @@
+{
+  "syscall_matrix": {
+    "memfd_create": {
+      "ret": 3,
+      "status": "OK",
+      "errno": 0
+    },
+    "memfd_secret": {
+      "ret": 3,
+      "status": "OK",
+      "errno": 0
+    },
+    "userfaultfd": {
+      "ret": -1,
+      "status": "ENOSYS",
+      "errno": 38
+    },
+    "kexec_load": {
+      "ret": -1,
+      "status": "ENOSYS",
+      "errno": 38
+    },
+    "landlock_create_ruleset": {
+      "ret": -1,
+      "status": "ENOSYS",
+      "errno": 38
+    },
+    "bpf_map_create": {
+      "ret": -1,
+      "status": "EPERM",
+      "errno": 1
+    },
+    "perf_event_open": {
+      "ret": -1,
+      "status": "EFAULT",
+      "errno": 14
+    },
+    "open_by_handle_at": {
+      "ret": -1,
+      "status": "EFAULT",
+      "errno": 14
+    }
+  },
+  "userns_tests": {
+    "unshare_Ur_id": {
+      "ok": true,
+      "rc": 0,
+      "stdout": "0",
+      "stderr": ""
+    },
+    "unshare_Urn_true": {
+      "ok": true,
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "unshare_Urmp_true": {
+      "ok": true,
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "unshare_CLONE_NEWNET_no_userns": {
+      "ok": false,
+      "rc": 1,
+      "stdout": "",
+      "stderr": "unshare: unshare failed: Operation not permitted"
+    }
+  },
+  "statvfs_root": {
+    "f_frsize": 4096,
+    "f_blocks": 25656558,
+    "f_bfree": 23547690,
+    "f_bavail": 22232874,
+    "reserved_blocks": 1314816,
+    "total_gib": 97.872,
+    "free_gib": 89.827,
+    "avail_gib": 84.812,
+    "reserved_gib": 5.016,
+    "reserved_pct_of_total": 5.12,
+    "f_files": 6553600,
+    "f_ffree": 6552386
+  }
+}

@@ -1,0 +1,6 @@
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda         98G  8.1G   85G   9% /overlay
+overlay          98G  8.1G   85G   9% /
+julesfs         3.0T   64G  2.9T   3% /.vm/virtiofs
+/dev/loop0      375M  375M     0 100% /mnt/disks/gcloud
+/dev/loop1      253M  253M     0 100% /mnt/disks/antigravity_plugins

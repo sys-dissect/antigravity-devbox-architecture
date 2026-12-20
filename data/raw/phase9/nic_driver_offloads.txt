@@ -1,0 +1,11 @@
+=== sysfs enp0s3 ===
+driver=virtio_net
+DRIVER=virtio_net
+MODALIAS=virtio:d00000001v00001AF4
+mtu=1460
+speed=-1
+duplex=unknown
+tx_queue_len=1000
+operstate=up
+addr_assign_type=0
+ethtool not installed

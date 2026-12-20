@@ -1,0 +1,23 @@
+readable=true
+[    0.000000] Linux version 6.18.65 (devbox@devbox) (gcc (GCC) 16.2.0, GNU ld (GNU Binutils) 2.46) #1-DevBox SMP PREEMPT_DYNAMIC @1795419406
+[    0.000000] DMI: Cloud Hypervisor cloud-hypervisor, BIOS 0 
+[    0.000000] DMI: Memory slots populated: 0/0
+[    0.000000] Hypervisor detected: KVM
+[    0.000004] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[    0.335841] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[    0.977861] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.984542] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x39a85afc727, max_idle_ns: 881590685098 ns
+[    1.490946] clocksource: Switched to clocksource kvm-clock
+[    1.504826] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[    1.552944] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x39a85afc727, max_idle_ns: 881590685098 ns
+[    1.553538] clocksource: Switched to clocksource tsc
+[    1.592515] virtiofs virtio4: virtio_fs_setup_dax: No cache capability
+[    1.647158] virtio_blk virtio1: 1/0/0 default/read/poll queues
+[    1.650493] virtio_blk virtio1: [vda] 209715200 512-byte logical blocks (107 GB/100 GiB)
+[    1.659101] nd_pmem namespace0.0: unable to guarantee persistence of writes
+[    3.122078] erofs (device pmem0): mounted with root inode @ nid 36.
+[    3.133533] EXT4-fs (vda): mounted filesystem adef33c7-8af1-4774-80db-e0e0e18d2b65 r/w with ordered data mode. Quota mode: disabled.
+[    3.448444]  erofs_dax_fault+0x1a/0x20
+[    3.987095] virtio_net virtio2 enp0s3: renamed from eth0 (while UP)
+[  814.272195] erofs (device loop0): mounted with root inode @ nid 36.
+[  814.295922] erofs (device loop1): mounted with root inode @ nid 36.

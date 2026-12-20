@@ -1,0 +1,15 @@
+subject=CN = Jules Sandbox Root CA
+issuer=CN = Jules Sandbox Root CA
+notBefore=Dec 20 16:54:17 2026 GMT
+notAfter=Dec 20 17:54:17 2036 GMT
+sha256 Fingerprint=08:DD:25:66:3A:10:57:5E:CD:E8:2A:14:E1:E9:49:A3:45:29:CE:54:A9:15:C3:10:D7:51:65:CA:78:1B:69:03
+serial=21185E7719E6833B7400CA738C3BC6F4
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (384 bit)
+                pub:
+--
+            X509v3 Key Usage: critical
+                Certificate Sign, CRL Sign
+            X509v3 Basic Constraints: critical
+                CA:TRUE
+            X509v3 Subject Key Identifier: 

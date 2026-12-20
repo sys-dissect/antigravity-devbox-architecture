@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this empirical systems profile or its reproduction scripts, please cite it as below."
+title: "antigravity-devbox-architecture: Empirical User-Space Profile of the Antigravity DevBox VM"
+type: dataset
+authors:
+  - family-names: Badve
+    given-names: Onkar
+    alias: sys-dissect
+repository-code: "https://github.com/sys-dissect/antigravity-devbox-architecture"
+license: MIT
+date-released: "2026-12-20"
+keywords:
+  - ai-agents
+  - sandbox
+  - cloud-hypervisor
+  - kvm
+  - erofs
+  - overlayfs
+  - benchmarks
+  - linux

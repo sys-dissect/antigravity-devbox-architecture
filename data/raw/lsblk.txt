@@ -1,0 +1,5 @@
+NAME   SIZE TYPE FSTYPE MOUNTPOINT
+loop0  376M loop erofs  /mnt/disks/gcloud
+loop1  254M loop erofs  /mnt/disks/antigravity_plugins
+vda    100G disk ext4   /overlay
+pmem0   12G disk erofs  

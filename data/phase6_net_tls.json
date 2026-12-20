@@ -1,0 +1,216 @@
+{
+  "phase": 6,
+  "topic": "extended_networking_and_tls",
+  "collected_at_utc": "2026-12-20T18:43:23.910241+00:00",
+  "local_ca_dir": "total 16\ndrwxr-xr-x 1 root root 4096 Dec 20 17:54 .\ndrwxr-xr-x 1 root root 4096 Nov 17 22:43 ..\n-rw-r--r-- 1 root root  664 Dec 20 17:54 jules-rootCA.crt",
+  "dns_results": [
+    {
+      "host": "example.com",
+      "ok": true,
+      "latency_ms": 3.31,
+      "ipv4": [
+        "104.20.23.154",
+        "172.66.147.243"
+      ],
+      "ipv6": [
+        "2606:4700:10::6814:179a",
+        "2606:4700:10::ac42:93f3"
+      ],
+      "any_synthetic_ipv4": false
+    },
+    {
+      "host": "github.com",
+      "ok": true,
+      "latency_ms": 1.18,
+      "ipv4": [
+        "57.155.223.240"
+      ],
+      "ipv6": [],
+      "any_synthetic_ipv4": false
+    },
+    {
+      "host": "api.github.com",
+      "ok": true,
+      "latency_ms": 2.6,
+      "ipv4": [
+        "20.205.243.168"
+      ],
+      "ipv6": [],
+      "any_synthetic_ipv4": false
+    },
+    {
+      "host": "pypi.org",
+      "ok": true,
+      "latency_ms": 0.75,
+      "ipv4": [
+        "151.101.0.223",
+        "151.101.128.223",
+        "151.101.192.223",
+        "151.101.64.223"
+      ],
+      "ipv6": [
+        "2a04:4e42:200::223",
+        "2a04:4e42:400::223",
+        "2a04:4e42:600::223",
+        "2a04:4e42::223"
+      ],
+      "any_synthetic_ipv4": false
+    },
+    {
+      "host": "cloudflare.com",
+      "ok": true,
+      "latency_ms": 0.53,
+      "ipv4": [
+        "104.16.132.229",
+        "104.16.133.229"
+      ],
+      "ipv6": [
+        "2606:4700::6810:84e5",
+        "2606:4700::6810:85e5"
+      ],
+      "any_synthetic_ipv4": false
+    }
+  ],
+  "tls_results": [
+    {
+      "host": "example.com",
+      "ok": true,
+      "tls_version": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "handshake_total_ms": 11.6,
+      "subject": {
+        "commonName": "example.com"
+      },
+      "issuer": {
+        "countryName": "US",
+        "organizationName": "SSL Corporation",
+        "commonName": "Cloudflare TLS Issuing ECC CA 3"
+      },
+      "not_before": "Nov 24 23:48:34 2026 GMT",
+      "not_after": "Feb 22 23:53:08 2027 GMT",
+      "openssl_verify": "0 (ok)",
+      "chain_subjects": [
+        "0 s:CN = example.com",
+        "1 s:C = US, O = SSL Corporation, CN = Cloudflare TLS Issuing ECC CA 3",
+        "2 s:C = US, O = SSL Corporation, CN = SSL.com TLS Transit ECC CA R2",
+        "3 s:C = US, O = SSL Corporation, CN = SSL.com TLS ECC Root CA 2022"
+      ]
+    },
+    {
+      "host": "github.com",
+      "ok": true,
+      "tls_version": "TLSv1.3",
+      "cipher": "TLS_AES_128_GCM_SHA256",
+      "handshake_total_ms": 9.76,
+      "subject": {
+        "commonName": "github.com"
+      },
+      "issuer": {
+        "countryName": "GB",
+        "organizationName": "Sectigo Limited",
+        "commonName": "Sectigo Public Server Authentication CA DV E36"
+      },
+      "not_before": "Oct 30 00:00:00 2026 GMT",
+      "not_after": "Jan 27 23:59:59 2027 GMT",
+      "openssl_verify": "0 (ok)",
+      "chain_subjects": [
+        "0 s:CN = github.com",
+        "1 s:C = GB, O = Sectigo Limited, CN = Sectigo Public Server Authentication CA DV E36",
+        "2 s:C = GB, O = Sectigo Limited, CN = Sectigo Public Server Authentication Root E46"
+      ]
+    },
+    {
+      "host": "pypi.org",
+      "ok": true,
+      "tls_version": "TLSv1.3",
+      "cipher": "TLS_AES_128_GCM_SHA256",
+      "handshake_total_ms": 7.64,
+      "subject": {
+        "commonName": "pypi.org"
+      },
+      "issuer": {
+        "countryName": "BE",
+        "organizationName": "GlobalSign nv-sa",
+        "commonName": "GlobalSign Atlas R46 DV TLS CA 2026 Q4"
+      },
+      "not_before": "Dec 15 04:38:57 2026 GMT",
+      "not_after": "Jul  2 03:38:57 2027 GMT",
+      "openssl_verify": "0 (ok)",
+      "chain_subjects": [
+        "0 s:CN = pypi.org",
+        "1 s:C = BE, O = GlobalSign nv-sa, CN = GlobalSign Atlas R46 DV TLS CA 2026 Q4",
+        "2 s:C = BE, O = GlobalSign nv-sa, CN = GlobalSign Root R46"
+      ]
+    },
+    {
+      "host": "cloudflare.com",
+      "ok": true,
+      "tls_version": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "handshake_total_ms": 9.49,
+      "subject": {
+        "commonName": "cloudflare.com"
+      },
+      "issuer": {
+        "countryName": "US",
+        "organizationName": "Google Trust Services",
+        "commonName": "WE1"
+      },
+      "not_before": "Nov  3 22:47:56 2026 GMT",
+      "not_after": "Feb  1 23:47:08 2027 GMT",
+      "openssl_verify": "0 (ok)",
+      "chain_subjects": [
+        "0 s:CN = cloudflare.com",
+        "1 s:C = US, O = Google Trust Services, CN = WE1",
+        "2 s:C = US, O = Google Trust Services LLC, CN = GTS Root R4"
+      ]
+    }
+  ],
+  "egress_matrix": {
+    "tcp_443_example_com": {
+      "ok": true,
+      "latency_ms": 3.04
+    },
+    "tcp_80_example_com": {
+      "ok": true,
+      "latency_ms": 3.06
+    },
+    "udp_53_1_1_1_1": {
+      "ok": true,
+      "bytes": 61,
+      "from": "1.1.1.1",
+      "latency_ms": 2.91
+    },
+    "tcp_53_1_1_1_1": {
+      "ok": true,
+      "bytes": 61,
+      "latency_ms": 4.16
+    },
+    "udp_123_time_cloudflare_com": {
+      "ok": true,
+      "bytes": 48,
+      "from": "162.159.200.1",
+      "latency_ms": 5.62
+    },
+    "tcp_443_ipv6_example_com": {
+      "ok": false,
+      "errno": 101,
+      "error": "[Errno 101] Network is unreachable",
+      "latency_ms": 0.13
+    }
+  },
+  "wan_download_10m": {
+    "url": "https://speed.cloudflare.com/__down?bytes=10485760",
+    "exit_code": 0,
+    "http_code": 200,
+    "ssl_verify_result": 0,
+    "http_version": "1.1",
+    "size_download_bytes": 10485760,
+    "speed_download_bps": 104038814,
+    "time_namelookup_s": 0.006605,
+    "time_connect_s": 0.009123,
+    "time_appconnect_s": 0.051058,
+    "time_starttransfer_s": 0.075676,
+    "time_total_s": 0.100787
+  }
+}

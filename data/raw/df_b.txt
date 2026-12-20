@@ -1,0 +1,6 @@
+Filesystem         1B-blocks        Used     Available Use% Mounted on
+/dev/vda        105089261568  8610631680   91093143552   9% /overlay
+overlay         105089261568  8610631680   91093143552   9% /
+julesfs        3242484854784 67811319808 3174656757760   3% /.vm/virtiofs
+/dev/loop0         393199616   393199616             0 100% /mnt/disks/gcloud
+/dev/loop1         264626176   264626176             0 100% /mnt/disks/antigravity_plugins

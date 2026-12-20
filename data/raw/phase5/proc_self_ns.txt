@@ -1,0 +1,13 @@
+total 0
+dr-x--x--x 2 antigravity antigravity 0 Dec 20 18:41 .
+dr-xr-xr-x 9 antigravity antigravity 0 Dec 20 18:41 ..
+lrwxrwxrwx 1 antigravity antigravity 0 Dec 20 18:41 cgroup -> cgroup:[4026531835]
+lrwxrwxrwx 1 antigravity antigravity 0 Dec 20 18:41 ipc -> ipc:[4026531839]
+lrwxrwxrwx 1 antigravity antigravity 0 Dec 20 18:41 mnt -> mnt:[4026531832]
+lrwxrwxrwx 1 antigravity antigravity 0 Dec 20 18:41 net -> net:[4026531833]
+lrwxrwxrwx 1 antigravity antigravity 0 Dec 20 18:41 pid -> pid:[4026531836]
+lrwxrwxrwx 1 antigravity antigravity 0 Dec 20 18:41 pid_for_children -> pid:[4026531836]
+lrwxrwxrwx 1 antigravity antigravity 0 Dec 20 18:41 time -> time:[4026531834]
+lrwxrwxrwx 1 antigravity antigravity 0 Dec 20 18:41 time_for_children -> time:[4026531834]
+lrwxrwxrwx 1 antigravity antigravity 0 Dec 20 18:41 user -> user:[4026531837]
+lrwxrwxrwx 1 antigravity antigravity 0 Dec 20 18:41 uts -> uts:[4026531838]

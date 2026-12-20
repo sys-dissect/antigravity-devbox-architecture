@@ -1,0 +1,7 @@
+/sys/fs/cgroup/cgroup.controllers	cpuset cpu io memory hugetlb pids
+/sys/fs/cgroup/cgroup.subtree_control	cpuset cpu io memory pids
+/sys/fs/cgroup/cmdlauncher.slice/cpu.max	max 100000
+/sys/fs/cgroup/cmdlauncher.slice/memory.max	16251482112
+/sys/fs/cgroup/cmdlauncher.slice/memory.high	max
+/sys/fs/cgroup/cmdlauncher.slice/memory.swap.max	max
+/sys/fs/cgroup/cmdlauncher.slice/pids.max	max

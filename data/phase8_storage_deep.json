@@ -1,0 +1,128 @@
+{
+  "phase": 8,
+  "topic": "storage_backing_and_io_deep_dive",
+  "collected_at_utc": "2026-12-20T18:51:11.463236+00:00",
+  "mnt_lower_meta": "/mnt/lower not accessible",
+  "proc_mounts_filtered": [
+    "/dev/vda /overlay ext4 rw,relatime,discard 0 0",
+    "overlay / overlay rw,relatime,lowerdir=/mnt/lower,upperdir=/mnt/overlay/upper,workdir=/mnt/overlay/work,uuid=on 0 0",
+    "/dev/vda /var/lib/docker ext4 rw,relatime,discard 0 0",
+    "/dev/vda /var/lib/containerd ext4 rw,relatime,discard 0 0",
+    "julesfs /.vm/virtiofs virtiofs rw,nosuid,nodev,relatime 0 0",
+    "/dev/vda /var/lib/disk-mounts ext4 rw,relatime,discard 0 0",
+    "/dev/loop0 /mnt/disks/gcloud erofs ro,nosuid,nodev,relatime,user_xattr,acl,cache_strategy=readaround 0 0",
+    "/dev/loop1 /mnt/disks/antigravity_plugins erofs ro,nosuid,nodev,relatime,user_xattr,acl,cache_strategy=readaround 0 0"
+  ],
+  "block_bus_meta": "=== /sys/block/vda/device ===\n/sys/devices/pci0000:00/0000:00:02.0/virtio1\nDRIVER=virtio_blk\nMODALIAS=virtio:d00000002v00001AF4\nqueue/dax=0\n=== /sys/block/pmem0/device ===\n/sys/devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0/namespace0.0\nDEVTYPE=nd_namespace_io\nDRIVER=nd_pmem\nMODALIAS=nd:t4\nqueue/dax=1\n=== /sys/class/dax ===\nls: cannot access '/sys/class/dax': No such file or directory\n=== /sys/bus/nd ===\ntotal 0\ndrwxr-xr-x 2 root root 0 Dec 20 18:51 .\ndrwxr-xr-x 4 root root 0 Dec 20 17:54 ..\nlrwxrwxrwx 1 root root 0 Dec 20 17:54 btt0.0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0/btt0.0\nlrwxrwxrwx 1 root root 0 Dec 20 17:54 dax0.0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0/dax0.0\nlrwxrwxrwx 1 root root 0 Dec 20 17:54 namespace0.0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0/namespace0.0\nlrwxrwxrwx 1 root root 0 Dec 20 17:54 ndbus0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0\nlrwxrwxrwx 1 root root 0 Dec 20 17:54 pfn0.0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0/pfn0.0\nlrwxrwxrwx 1 root root 0 Dec 20 17:54 region0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0",
+  "sysctl_dirty": {
+    "vm.dirty_ratio": "20",
+    "vm.dirty_background_ratio": "10",
+    "vm.dirty_bytes": "0",
+    "vm.dirty_background_bytes": "0",
+    "vm.dirty_expire_centisecs": "3000",
+    "vm.dirty_writeback_centisecs": "500"
+  },
+  "benchmarks": {
+    "buffered_write_sweep": [
+      {
+        "size_mib": 16,
+        "write_only_s": 0.0262,
+        "write_only_mib_s": 610.67,
+        "fdatasync_s": 0.0139,
+        "total_synced_s": 0.0401,
+        "synced_mib_s": 399.48
+      },
+      {
+        "size_mib": 64,
+        "write_only_s": 0.3434,
+        "write_only_mib_s": 186.37,
+        "fdatasync_s": 0.0239,
+        "total_synced_s": 0.3673,
+        "synced_mib_s": 174.25
+      },
+      {
+        "size_mib": 256,
+        "write_only_s": 1.458,
+        "write_only_mib_s": 175.58,
+        "fdatasync_s": 0.1778,
+        "total_synced_s": 1.6358,
+        "synced_mib_s": 156.5
+      },
+      {
+        "size_mib": 512,
+        "write_only_s": 2.9162,
+        "write_only_mib_s": 175.57,
+        "fdatasync_s": 0.3848,
+        "total_synced_s": 3.3011,
+        "synced_mib_s": 155.1
+      }
+    ],
+    "odirect_rand4k_read_qd": [
+      {
+        "qd": 1,
+        "total_ops": 2000,
+        "wall_s": 0.8949,
+        "iops": 2235,
+        "p50_us": 402.13,
+        "p99_us": 2372.86,
+        "max_us": 4498.05
+      },
+      {
+        "qd": 4,
+        "total_ops": 6000,
+        "wall_s": 0.6121,
+        "iops": 9802,
+        "p50_us": 354.54,
+        "p99_us": 759.66,
+        "max_us": 3239.13
+      },
+      {
+        "qd": 16,
+        "total_ops": 9600,
+        "wall_s": 1.4958,
+        "iops": 6418,
+        "p50_us": 640.88,
+        "p99_us": 22470.89,
+        "max_us": 105215.98
+      }
+    ],
+    "tmpfs_control": {
+      "path": "/dev/shm",
+      "size_mib": 128,
+      "seq_write_mib_s": 192.03,
+      "seq_read_mib_s": 4432.02,
+      "mmap_msync_4k": {
+        "n": 1000,
+        "min_us": 0.9,
+        "p50_us": 2.75,
+        "p95_us": 3.09,
+        "p99_us": 4.36,
+        "max_us": 45.92,
+        "mean_us": 2.71
+      }
+    },
+    "overlayfs_metadata_ops": {
+      "create_64b_close": {
+        "n": 1000,
+        "elapsed_s": 0.0606,
+        "ops_per_s": 16500
+      },
+      "stat": {
+        "n": 1000,
+        "elapsed_s": 0.0024,
+        "ops_per_s": 421037
+      },
+      "unlink": {
+        "n": 1000,
+        "elapsed_s": 0.0108,
+        "ops_per_s": 92727
+      },
+      "create_64b_fdatasync_unlink": {
+        "n": 200,
+        "elapsed_s": 1.0526,
+        "ops_per_s": 190.0,
+        "avg_ms": 5.26
+      }
+    }
+  }
+}

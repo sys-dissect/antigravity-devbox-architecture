@@ -1,0 +1,4 @@
+{
+  "rtt_tcp_nodelay_1b": {"n": 10000, "min_us": 39.18, "p50_us": 59.90, "p95_us": 89.17, "p99_us": 126.52, "max_us": 502.50, "mean_us": 64.00},
+  "throughput_tcp_stream": {"total_mib": 512, "chunk_kib": 64, "bytes_transferred": 536870912, "elapsed_s": 0.3176, "throughput_gib_s": 1.57, "throughput_gbps": 13.52}
+}

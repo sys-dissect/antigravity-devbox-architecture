@@ -1,0 +1,2 @@
+drwxr-xr-x 8 root root 4096 Dec 20 18:07 /overlay
+writable_by_user=false

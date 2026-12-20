@@ -1,0 +1,20 @@
+Name:	grep
+Umask:	0022
+State:	R (running)
+Uid:	1001	1001	1001	1001
+Gid:	1001	1001	1001	1001
+Groups:	27 990 1001 
+NStgid:	14303
+NSpid:	14303
+NSpgid:	14291
+NSsid:	14291
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	000001ffffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Seccomp_filters:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled

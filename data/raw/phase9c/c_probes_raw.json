@@ -1,0 +1,18 @@
+{
+  "simd_fma_scaling": {
+    "scalar_1t": {"threads": 1, "iters": 100000000, "wall_s": 0.3083, "agg_gflops": 2.59, "per_thread_gflops": 2.59, "sink": 484594.28},
+    "avx2_1t": {"threads": 1, "iters": 100000000, "wall_s": 0.1547, "agg_gflops": 20.68, "per_thread_gflops": 20.68, "sink": 1938377.12},
+    "avx512_1t": {"threads": 1, "iters": 100000000, "wall_s": 0.1826, "agg_gflops": 35.05, "per_thread_gflops": 35.05, "sink": 3876754.24},
+    "avx2_4t": {"threads": 4, "iters": 100000000, "wall_s": 0.1552, "agg_gflops": 82.48, "per_thread_gflops": 20.62, "sink": 7753508.48},
+    "avx512_4t": {"threads": 4, "iters": 100000000, "wall_s": 0.1817, "agg_gflops": 140.92, "per_thread_gflops": 35.23, "sink": 15507016.95}
+  },
+  "tmpfs_alloc_comparison": {
+    "size_mib": 128,
+    "fresh_write_s": 0.8356, "fresh_write_mib_s": 153.18,
+    "ftruncate_mmap_cold_s": 0.1096, "ftruncate_mmap_cold_mib_s": 1168.30,
+    "ftruncate_mmap_warm_s": 0.0216, "ftruncate_mmap_warm_mib_s": 5923.31,
+    "posix_fallocate_rc": 0, "fallocate_s": 0.0173, "write_after_fallocate_s": 0.0294, "write_after_fallocate_mib_s": 4360.67
+  },
+  "madv_hugepage_smaps_check": {"alloc_mib": 32, "madvise_rc": 0, "vma_size_kb": 32768, "vma_rss_kb": 32768, "anon_hugepages_kb": 32768},
+  "io_uring_setup": {"supported": true, "errno": 0, "features": "0x3ffff"}
+}

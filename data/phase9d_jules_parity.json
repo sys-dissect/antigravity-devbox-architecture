@@ -1,0 +1,579 @@
+{
+  "phase": "9d",
+  "topic": "jules_parity_checks",
+  "collected_at_utc": "2026-12-20T19:12:45.419926+00:00",
+  "kernel_config_parity": [
+    "# CONFIG_AUDIT is not set",
+    "CONFIG_BPF_UNPRIV_DEFAULT_OFF=y",
+    "CONFIG_IO_URING=y",
+    "# CONFIG_KEXEC is not set",
+    "# CONFIG_KEXEC_FILE is not set",
+    "# CONFIG_RANDOMIZE_BASE is not set",
+    "CONFIG_SECCOMP=y",
+    "CONFIG_STACKPROTECTOR_STRONG=y",
+    "CONFIG_RANDOMIZE_KSTACK_OFFSET=y",
+    "CONFIG_STRICT_KERNEL_RWX=y",
+    "# CONFIG_MODULES is not set",
+    "CONFIG_MEMFD_CREATE=y",
+    "CONFIG_SECRETMEM=y",
+    "# CONFIG_USERFAULTFD is not set",
+    "CONFIG_VIRTIO_CONSOLE=y",
+    "CONFIG_VMGENID=y",
+    "CONFIG_FUSE_FS=y",
+    "CONFIG_SECURITY=y",
+    "CONFIG_SECURITYFS=y",
+    "# CONFIG_SECURITY_APPARMOR is not set",
+    "# CONFIG_SECURITY_YAMA is not set",
+    "CONFIG_SECURITY_LOCKDOWN_LSM=y",
+    "# CONFIG_SECURITY_LANDLOCK is not set",
+    "CONFIG_FORTIFY_SOURCE=y",
+    "# CONFIG_HARDENED_USERCOPY is not set",
+    "# CONFIG_FTRACE is not set"
+  ],
+  "virtio_devices": [
+    {
+      "dev": "virtio0",
+      "device_id": "0x0003",
+      "vendor_id": "0x1af4",
+      "driver": "virtio_console"
+    },
+    {
+      "dev": "virtio1",
+      "device_id": "0x0002",
+      "vendor_id": "0x1af4",
+      "driver": "virtio_blk"
+    },
+    {
+      "dev": "virtio2",
+      "device_id": "0x0001",
+      "vendor_id": "0x1af4",
+      "driver": "virtio_net"
+    },
+    {
+      "dev": "virtio3",
+      "device_id": "0x0004",
+      "vendor_id": "0x1af4",
+      "driver": "virtio_rng"
+    },
+    {
+      "dev": "virtio4",
+      "device_id": "0x001a",
+      "vendor_id": "0x1af4",
+      "driver": "virtiofs"
+    },
+    {
+      "dev": "virtio5",
+      "device_id": "0x001b",
+      "vendor_id": "0x1af4",
+      "driver": "virtio_pmem"
+    },
+    {
+      "dev": "virtio6",
+      "device_id": "0x0013",
+      "vendor_id": "0x1af4",
+      "driver": "vmw_vsock_virtio_transport"
+    },
+    {
+      "dev": "virtio7",
+      "device_id": "0x0005",
+      "vendor_id": "0x1af4",
+      "driver": "virtio_balloon"
+    }
+  ],
+  "interrupts_virtio": [
+    "25:          1          0          0          0  IO-APIC  13-edge      ACPI:Ged",
+    " 26:          0          0          0          0 PCI-MSIX-0000:00:05.0   0-edge      virtio4-config",
+    " 27:          0          0          1          0 PCI-MSIX-0000:00:05.0   1-edge      virtio4-hiprio",
+    " 28:          0          0          0        183 PCI-MSIX-0000:00:05.0   2-edge      virtio4-requests.0",
+    " 29:          0          0          0          0 PCI-MSIX-0000:00:08.0   0-edge      virtio7-config",
+    " 30:          1          0          0          0 PCI-MSIX-0000:00:08.0   1-edge      virtio7-inflate",
+    " 31:          0          1          0          0 PCI-MSIX-0000:00:08.0   2-edge      virtio7-deflate",
+    " 32:          0          0          7          0 PCI-MSIX-0000:00:08.0   3-edge      virtio7-stats",
+    " 33:          0          0          0        191 PCI-MSIX-0000:00:08.0   4-edge      virtio7-reporting_vq",
+    " 34:          2          0          0          0 PCI-MSIX-0000:00:01.0   0-edge      virtio0-config",
+    " 35:          0          1          0          0 PCI-MSIX-0000:00:01.0   1-edge      virtio0-input",
+    " 36:          0          0        848          0 PCI-MSIX-0000:00:01.0   2-edge      virtio0-output",
+    " 37:          0          0          0          0 PCI-MSIX-0000:00:04.0   0-edge      virtio3-config",
+    " 38:         84          0          0          0 PCI-MSIX-0000:00:04.0   1-edge      virtio3-input",
+    " 39:          0          0          0          0 PCI-MSIX-0000:00:02.0   0-edge      virtio1-config",
+    " 40:          0          0      23115          0 PCI-MSIX-0000:00:02.0   1-edge      virtio1-req.0",
+    " 41:          0          0          0          0 PCI-MSIX-0000:00:06.0   0-edge      virtio5-config",
+    " 42:          0          0          0          1 PCI-MSIX-0000:00:06.0   1-edge      virtio5-flush_queue",
+    " 43:          1          0          0          0 PCI-MSIX-0000:00:03.0   0-edge      virtio2-config",
+    " 44:          0       2685          0          0 PCI-MSIX-0000:00:03.0   1-edge      virtio2-input.0",
+    " 45:          0          0       2613          0 PCI-MSIX-0000:00:03.0   2-edge      virtio2-output.0",
+    " 46:          0          0          0          0 PCI-MSIX-0000:00:07.0   0-edge      virtio6-config",
+    " 47:       4794          0          0          0 PCI-MSIX-0000:00:07.0   1-edge      virtio6-rx",
+    " 48:          0      10966          0          0 PCI-MSIX-0000:00:07.0   2-edge      virtio6-tx",
+    " 49:          0          0          1          0 PCI-MSIX-0000:00:07.0   3-edge      virtio6-event"
+  ],
+  "acpi_devices": [
+    {
+      "dev": "ACPI0007:00",
+      "modalias": "acpi:ACPI0007:",
+      "driver": ""
+    },
+    {
+      "dev": "ACPI0007:01",
+      "modalias": "acpi:ACPI0007:",
+      "driver": ""
+    },
+    {
+      "dev": "ACPI0007:02",
+      "modalias": "acpi:ACPI0007:",
+      "driver": ""
+    },
+    {
+      "dev": "ACPI0007:03",
+      "modalias": "acpi:ACPI0007:",
+      "driver": ""
+    },
+    {
+      "dev": "ACPI0010:00",
+      "modalias": "acpi:ACPI0010:PNP0A05:",
+      "driver": ""
+    },
+    {
+      "dev": "ACPI0013:00",
+      "modalias": "acpi:ACPI0013:",
+      "driver": ""
+    },
+    {
+      "dev": "device:00",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:01",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:02",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:03",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:04",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:05",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:06",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:07",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:08",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:09",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:0a",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:0b",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:0c",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:0d",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:0e",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:0f",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:10",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:11",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:12",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:13",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:14",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:15",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:16",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:17",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:18",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:19",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:1a",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:1b",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:1c",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:1d",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:1e",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "device:1f",
+      "modalias": "",
+      "driver": ""
+    },
+    {
+      "dev": "LNXSYBUS:00",
+      "modalias": "acpi:LNXSYBUS:",
+      "driver": ""
+    },
+    {
+      "dev": "LNXSYBUS:01",
+      "modalias": "acpi:LNXSYBUS:",
+      "driver": ""
+    },
+    {
+      "dev": "LNXSYSTM:00",
+      "modalias": "acpi:LNXSYSTM:",
+      "driver": ""
+    },
+    {
+      "dev": "PNP0501:00",
+      "modalias": "acpi:PNP0501:",
+      "driver": ""
+    },
+    {
+      "dev": "PNP0A06:00",
+      "modalias": "acpi:PNP0A06:",
+      "driver": ""
+    },
+    {
+      "dev": "PNP0A06:01",
+      "modalias": "acpi:PNP0A06:",
+      "driver": ""
+    },
+    {
+      "dev": "PNP0A06:02",
+      "modalias": "acpi:PNP0A06:",
+      "driver": ""
+    },
+    {
+      "dev": "PNP0A06:03",
+      "modalias": "acpi:PNP0A06:",
+      "driver": ""
+    },
+    {
+      "dev": "PNP0A08:00",
+      "modalias": "acpi:PNP0A08:PNP0A03:",
+      "driver": ""
+    },
+    {
+      "dev": "PNP0C02:00",
+      "modalias": "acpi:PNP0C02:",
+      "driver": ""
+    },
+    {
+      "dev": "PNP0C02:01",
+      "modalias": "acpi:PNP0C02:",
+      "driver": ""
+    },
+    {
+      "dev": "PNP0C0C:00",
+      "modalias": "acpi:PNP0C0C:",
+      "driver": ""
+    },
+    {
+      "dev": "VMGENCTR:00",
+      "modalias": "acpi:VMGENCTR:VM_GEN_COUNTER:",
+      "driver": ""
+    }
+  ],
+  "dev_nodes": [
+    "ls: cannot access '/dev/kvm': No such file or directory",
+    "crw-rw-rw- 1 root root    10, 229 Dec 20 17:54 /dev/fuse",
+    "crw-rw-rw- 1 root root    10, 200 Dec 20 17:54 /dev/net/tun",
+    "crw-rw---- 1 root dialout  4,  64 Dec 20 17:54 /dev/ttyS0",
+    "crw-rw-rw- 1 root root    10, 257 Dec 20 17:54 /dev/vsock"
+  ],
+  "sysctl_extra": {
+    "fs.epoll.max_user_watches": "3646909",
+    "kernel.io_uring_disabled": "0",
+    "kernel.kptr_restrict": "1",
+    "kernel.dmesg_restrict": "0",
+    "kernel.unprivileged_bpf_disabled": "2",
+    "kernel.perf_event_paranoid": "2",
+    "kernel.randomize_va_space": "2"
+  },
+  "logind_overrides": [
+    "[Login]"
+  ],
+  "extra_toolchains": [
+    {
+      "tool": "google-chrome",
+      "path": "/usr/bin/google-chrome",
+      "version": "Google Chrome 158.0.8127.36 "
+    },
+    {
+      "tool": "chromium",
+      "path": "<absent>",
+      "version": ""
+    },
+    {
+      "tool": "chromium-browser",
+      "path": "<absent>",
+      "version": ""
+    },
+    {
+      "tool": "playwright",
+      "path": "/opt/pyenv/shims/playwright",
+      "version": "Version 1.65.2"
+    },
+    {
+      "tool": "clang",
+      "path": "/usr/bin/clang",
+      "version": "Ubuntu clang version 18.1.3 (1ubuntu1)"
+    },
+    {
+      "tool": "clang++",
+      "path": "/usr/bin/clang++",
+      "version": "Ubuntu clang version 18.1.3 (1ubuntu1)"
+    },
+    {
+      "tool": "ninja",
+      "path": "/usr/bin/ninja",
+      "version": "1.11.1"
+    },
+    {
+      "tool": "bun",
+      "path": "/usr/local/bun/bin/bun",
+      "version": "1.2.14"
+    },
+    {
+      "tool": "dotnet",
+      "path": "/usr/lib/dotnet/dotnet",
+      "version": "10.0.115"
+    },
+    {
+      "tool": "php",
+      "path": "/usr/bin/php",
+      "version": "PHP 8.3.6 (cli) (built: Oct 19 2026 15:16:58) (NTS)"
+    },
+    {
+      "tool": "ruby",
+      "path": "/usr/bin/ruby",
+      "version": "ruby 3.2.3 (2024-01-18 revision 52bb2ac0a6) [x86_64-linux-gnu]"
+    },
+    {
+      "tool": "flutter",
+      "path": "/opt/flutter/bin/flutter",
+      "version": "Flutter 3.50.0 \u2022 channel stable \u2022 https://github.com/flutter/flutter.git"
+    },
+    {
+      "tool": "uv",
+      "path": "/opt/pipx/bin/uv",
+      "version": "uv 0.13.9 (x86_64-unknown-linux-gnu)"
+    },
+    {
+      "tool": "poetry",
+      "path": "/opt/pipx/bin/poetry",
+      "version": "Poetry (version 2.5.1)"
+    },
+    {
+      "tool": "ruff",
+      "path": "/opt/pipx/bin/ruff",
+      "version": "ruff 0.17.5"
+    },
+    {
+      "tool": "pytest",
+      "path": "/opt/pipx/bin/pytest",
+      "version": "pytest 9.2.0"
+    },
+    {
+      "tool": "sdkmanager",
+      "path": "/opt/android-sdk/cmdline-tools/latest/bin/sdkmanager",
+      "version": "19.0"
+    },
+    {
+      "tool": "adb",
+      "path": "/opt/android-sdk/platform-tools/adb",
+      "version": "Android Debug Bridge version 1.0.41"
+    },
+    {
+      "tool": "dockerd",
+      "path": "/usr/bin/dockerd",
+      "version": "Docker version 29.10.0, build 06db173"
+    }
+  ],
+  "syscall_matrix_unprivileged": {
+    "memfd_create": {
+      "ret": 3,
+      "status": "OK",
+      "errno": 0
+    },
+    "memfd_secret": {
+      "ret": 3,
+      "status": "OK",
+      "errno": 0
+    },
+    "userfaultfd": {
+      "ret": -1,
+      "status": "ENOSYS",
+      "errno": 38
+    },
+    "kexec_load": {
+      "ret": -1,
+      "status": "ENOSYS",
+      "errno": 38
+    },
+    "landlock_create_ruleset": {
+      "ret": -1,
+      "status": "ENOSYS",
+      "errno": 38
+    },
+    "bpf_map_create": {
+      "ret": -1,
+      "status": "EPERM",
+      "errno": 1
+    },
+    "perf_event_open": {
+      "ret": -1,
+      "status": "EFAULT",
+      "errno": 14
+    },
+    "open_by_handle_at": {
+      "ret": -1,
+      "status": "EFAULT",
+      "errno": 14
+    }
+  },
+  "userns_tests": {
+    "unshare_Ur_id": {
+      "ok": true,
+      "rc": 0,
+      "stdout": "0",
+      "stderr": ""
+    },
+    "unshare_Urn_true": {
+      "ok": true,
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "unshare_Urmp_true": {
+      "ok": true,
+      "rc": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "unshare_CLONE_NEWNET_no_userns": {
+      "ok": false,
+      "rc": 1,
+      "stdout": "",
+      "stderr": "unshare: unshare failed: Operation not permitted"
+    }
+  },
+  "statvfs_root": {
+    "f_frsize": 4096,
+    "f_blocks": 25656558,
+    "f_bfree": 23547690,
+    "f_bavail": 22232874,
+    "reserved_blocks": 1314816,
+    "total_gib": 97.872,
+    "free_gib": 89.827,
+    "avail_gib": 84.812,
+    "reserved_gib": 5.016,
+    "reserved_pct_of_total": 5.12,
+    "f_files": 6553600,
+    "f_ffree": 6552386
+  },
+  "docker_run_smoke": [
+    "=== docker run --rm alpine uname -a ===",
+    "Unable to find image 'alpine:latest' locally",
+    "latest: Pulling from library/alpine",
+    "da0a1c98e295: Pulling fs layer",
+    "da0a1c98e295: Download complete",
+    "da0a1c98e295: Pull complete",
+    "19992df94a42: Download complete",
+    "3110d30f97bb: Download complete",
+    "Digest: sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+    "Status: Downloaded newer image for alpine:latest",
+    "Linux 0e2f85889ccb 6.18.65 #1-DevBox SMP PREEMPT_DYNAMIC @1795419406 x86_64 Linux",
+    "exit_code=0"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "phase": 1,
+  "collected_at_utc": "2026-12-20T18:12:31.475316+00:00",
+  "system": {
+    "hostname": "devbox",
+    "uname": "Linux devbox 6.18.65 #1-DevBox SMP PREEMPT_DYNAMIC @1795419406 x86_64 x86_64 x86_64 GNU/Linux",
+    "id": "uid=1001(antigravity) gid=1001(antigravity) groups=1001(antigravity),27(sudo),990(docker)",
+    "os_release": {
+      "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+      "NAME": "Ubuntu",
+      "VERSION_ID": "24.04",
+      "VERSION": "24.04.5 LTS (Noble Numbat)",
+      "VERSION_CODENAME": "noble",
+      "ID": "ubuntu",
+      "ID_LIKE": "debian",
+      "HOME_URL": "https://www.ubuntu.com/",
+      "SUPPORT_URL": "https://help.ubuntu.com/",
+      "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+      "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+      "UBUNTU_CODENAME": "noble",
+      "LOGO": "ubuntu-logo"
+    }
+  },
+  "cpu": {
+    "Architecture": "x86_64",
+    "CPU(s)": "4",
+    "On-line CPU(s) list": "0-3",
+    "Vendor ID": "GenuineIntel",
+    "Model name": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "Thread(s) per core": "1",
+    "Core(s) per socket": "4",
+    "Socket(s)": "1",
+    "Hypervisor vendor": "KVM",
+    "Virtualization type": "full",
+    "L1d cache": "64 KiB (2 instances)",
+    "L1i cache": "64 KiB (2 instances)",
+    "L2 cache": "2 MiB (2 instances)",
+    "L3 cache": "38.5 MiB (1 instance)",
+    "NUMA node(s)": "1",
+    "flag_count": "92",
+    "notable_simd_flags": [
+      "sse4_2",
+      "avx",
+      "avx2",
+      "fma",
+      "aes",
+      "avx512f",
+      "avx512dq",
+      "avx512bw",
+      "avx512vl"
+    ]
+  },
+  "memory": {
+    "mem_bytes": {
+      "total": 16788353024,
+      "used": 576557056,
+      "free": 16359096320,
+      "shared": 15355904,
+      "buff_cache": 66342912,
+      "available": 16211795968
+    },
+    "swap_bytes": {
+      "total": 8589930496,
+      "used": 0,
+      "free": 8589930496
+    }
+  },
+  "mounts": [
+    {
+      "filesystem": "/dev/vda",
+      "size_bytes": 105089261568,
+      "used_bytes": 8610631680,
+      "avail_bytes": 91093143552,
+      "use_pct": "9%",
+      "mounted_on": "/overlay"
+    },
+    {
+      "filesystem": "overlay",
+      "size_bytes": 105089261568,
+      "used_bytes": 8610631680,
+      "avail_bytes": 91093143552,
+      "use_pct": "9%",
+      "mounted_on": "/"
+    },
+    {
+      "filesystem": "julesfs",
+      "size_bytes": 3242484854784,
+      "used_bytes": 67811319808,
+      "avail_bytes": 3174656757760,
+      "use_pct": "3%",
+      "mounted_on": "/.vm/virtiofs"
+    },
+    {
+      "filesystem": "/dev/loop0",
+      "size_bytes": 393199616,
+      "used_bytes": 393199616,
+      "avail_bytes": 0,
+      "use_pct": "100%",
+      "mounted_on": "/mnt/disks/gcloud"
+    },
+    {
+      "filesystem": "/dev/loop1",
+      "size_bytes": 264626176,
+      "used_bytes": 264626176,
+      "avail_bytes": 0,
+      "use_pct": "100%",
+      "mounted_on": "/mnt/disks/antigravity_plugins"
+    }
+  ],
+  "toolchains": {
+    "git": "git version 2.56.1",
+    "curl": "curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10",
+    "rg": "ripgrep 14.1.0",
+    "jq": "jq-1.7",
+    "tmux": "tmux 3.4",
+    "python3": "Python 3.12.16",
+    "pip3": "pip 26.3 from /opt/pyenv/versions/3.12.16/lib/python3.12/site-packages/pip (python 3.12)",
+    "node": "v22.23.5",
+    "npm": "12.2.2",
+    "pnpm": "12.21.0",
+    "yarn": "1.22.22",
+    "go": "go version go1.24.3 linux/amd64",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+    "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+    "java": "openjdk version \"21.0.13.0.3\" 2026-10-24",
+    "javac": "javac 21.0.13.0.3",
+    "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "g++": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "make": "GNU Make 4.3",
+    "cmake": "cmake version 3.28.3",
+    "docker": "Docker version 29.10.0, build fdd4b8e"
+  }
+}

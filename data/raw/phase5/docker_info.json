@@ -1,0 +1,1 @@
+{"server_version":"29.10.0","driver":"overlayfs","cgroup_driver":"systemd","cgroup_version":"2","default_runtime":"runc","security_options":["name=seccomp,profile=builtin","name=cgroupns"],"os_type":"linux","architecture":"x86_64","ncpu":4,"mem_total_bytes":16788353024,"kernel_version":"6.18.65","operating_system":"Ubuntu 24.04.5 LTS","experimental":false}

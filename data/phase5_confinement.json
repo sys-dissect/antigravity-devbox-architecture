@@ -1,0 +1,123 @@
+{
+  "phase": 5,
+  "topic": "confinement_and_container_posture",
+  "collected_at_utc": "2026-12-20T18:41:56.286255+00:00",
+  "proc_self_status": {
+    "Name": "grep",
+    "Umask": "0022",
+    "State": "R (running)",
+    "Uid": "1001\t1001\t1001\t1001",
+    "Gid": "1001\t1001\t1001\t1001",
+    "Groups": "27 990 1001",
+    "NStgid": "14303",
+    "NSpid": "14303",
+    "NSpgid": "14291",
+    "NSsid": "14291",
+    "CapInh": "0000000000000000",
+    "CapPrm": "0000000000000000",
+    "CapEff": "0000000000000000",
+    "CapBnd": "000001ffffffffff",
+    "CapAmb": "0000000000000000",
+    "NoNewPrivs": "0",
+    "Seccomp": "0",
+    "Seccomp_filters": "0",
+    "Speculation_Store_Bypass": "thread vulnerable",
+    "SpeculationIndirectBranch": "conditional enabled"
+  },
+  "capabilities_decoded": {
+    "CapInh": {
+      "hex": "0000000000000000",
+      "decoded": "0x0000000000000000="
+    },
+    "CapPrm": {
+      "hex": "0000000000000000",
+      "decoded": "0x0000000000000000="
+    },
+    "CapEff": {
+      "hex": "0000000000000000",
+      "decoded": "0x0000000000000000="
+    },
+    "CapBnd": {
+      "hex": "000001ffffffffff",
+      "decoded": "0x000001ffffffffff=cap_chown,cap_dac_override,cap_dac_read_search,cap_fowner,cap_fsetid,cap_kill,cap_setgid,cap_setuid,cap_setpcap,cap_linux_immutable,cap_net_bind_service,cap_net_broadcast,cap_net_admin,cap_net_raw,cap_ipc_lock,cap_ipc_owner,cap_sys_module,cap_sys_rawio,cap_sys_chroot,cap_sys_ptrace,cap_sys_pacct,cap_sys_admin,cap_sys_boot,cap_sys_nice,cap_sys_resource,cap_sys_time,cap_sys_tty_config,cap_mknod,cap_lease,cap_audit_write,cap_audit_control,cap_setfcap,cap_mac_override,cap_mac_admin,cap_syslog,cap_wake_alarm,cap_block_suspend,cap_audit_read,cap_perfmon,cap_bpf,cap_checkpoint_restore"
+    },
+    "CapAmb": {
+      "hex": "0000000000000000",
+      "decoded": "0x0000000000000000="
+    }
+  },
+  "lsm": "lockdown,capability",
+  "apparmor_self": "unreadable",
+  "namespaces": {
+    "cgroup": "cgroup:[4026531835]",
+    "ipc": "ipc:[4026531839]",
+    "mnt": "mnt:[4026531832]",
+    "net": "net:[4026531833]",
+    "pid": "pid:[4026531836]",
+    "pid_for_children": "pid:[4026531836]",
+    "time": "time:[4026531834]",
+    "time_for_children": "time:[4026531834]",
+    "user": "user:[4026531837]",
+    "uts": "uts:[4026531838]"
+  },
+  "proc_self_cgroup": "0::/cmdlauncher.slice",
+  "cgroup_limits": {
+    "/sys/fs/cgroup/cgroup.controllers": "cpuset cpu io memory hugetlb pids",
+    "/sys/fs/cgroup/cgroup.subtree_control": "cpuset cpu io memory pids",
+    "/sys/fs/cgroup/cmdlauncher.slice/cpu.max": "max 100000",
+    "/sys/fs/cgroup/cmdlauncher.slice/memory.max": "16251482112",
+    "/sys/fs/cgroup/cmdlauncher.slice/memory.high": "max",
+    "/sys/fs/cgroup/cmdlauncher.slice/memory.swap.max": "max",
+    "/sys/fs/cgroup/cmdlauncher.slice/pids.max": "max"
+  },
+  "ulimit_raw": "real-time non-blocking time  (microseconds, -R) unlimited\ncore file size              (blocks, -c) 0\ndata seg size               (kbytes, -d) unlimited\nscheduling priority                 (-e) 0\nfile size                   (blocks, -f) unlimited\npending signals                     (-i) 63996\nmax locked memory           (kbytes, -l) 8192\nmax memory size             (kbytes, -m) unlimited\nopen files                          (-n) 1024\npipe size                (512 bytes, -p) 8\nPOSIX message queues         (bytes, -q) 819200\nreal-time priority                  (-r) 0\nstack size                  (kbytes, -s) 8192\ncpu time                   (seconds, -t) unlimited\nmax user processes                  (-u) 63996\nvirtual memory              (kbytes, -v) unlimited\nfile locks                          (-x) unlimited",
+  "sysctl_hardening": {
+    "kernel.yama.ptrace_scope": "<unavailable>",
+    "kernel.unprivileged_userns_clone": "<unavailable>",
+    "kernel.unprivileged_bpf_disabled": "2",
+    "kernel.dmesg_restrict": "0",
+    "kernel.kptr_restrict": "1",
+    "kernel.perf_event_paranoid": "2",
+    "kernel.randomize_va_space": "2",
+    "kernel.kexec_load_disabled": "<unavailable>",
+    "kernel.modules_disabled": "<unavailable>",
+    "kernel.core_pattern": "core",
+    "fs.protected_hardlinks": "1",
+    "fs.protected_symlinks": "1",
+    "fs.protected_fifos": "1",
+    "fs.protected_regular": "2",
+    "fs.suid_dumpable": "0",
+    "user.max_user_namespaces": "63996",
+    "vm.swappiness": "10",
+    "vm.overcommit_memory": "0"
+  },
+  "transparent_hugepage": {
+    "enabled": "always [madvise] never",
+    "defrag": "always defer defer+madvise [madvise] never"
+  },
+  "ptrace_own_child": {
+    "target": "own_forked_child",
+    "attach_ok": true,
+    "errno": 0,
+    "error": ""
+  },
+  "docker_info": {
+    "server_version": "29.10.0",
+    "driver": "overlayfs",
+    "cgroup_driver": "systemd",
+    "cgroup_version": "2",
+    "default_runtime": "runc",
+    "security_options": [
+      "name=seccomp,profile=builtin",
+      "name=cgroupns"
+    ],
+    "os_type": "linux",
+    "architecture": "x86_64",
+    "ncpu": 4,
+    "mem_total_bytes": 16788353024,
+    "kernel_version": "6.18.65",
+    "operating_system": "Ubuntu 24.04.5 LTS",
+    "experimental": false
+  },
+  "docker_info_err": ""
+}

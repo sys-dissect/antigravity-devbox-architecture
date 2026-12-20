@@ -1,0 +1,7 @@
+	ext4
+	fuseblk
+nodev	fuse
+nodev	fusectl
+nodev	virtiofs
+nodev	overlay
+	erofs

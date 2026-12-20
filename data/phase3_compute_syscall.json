@@ -1,0 +1,441 @@
+{
+  "phase": 3,
+  "topic": "compute_cache_syscall",
+  "collected_at_utc": "2026-12-20T18:38:24.319097+00:00",
+  "cpuinfo_cpu0": {
+    "vendor_id": "GenuineIntel",
+    "cpu family": "6",
+    "model": "85",
+    "model name": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "stepping": "3",
+    "microcode": "0x1",
+    "cpu MHz": "1999.999",
+    "cache size": "39424 KB",
+    "bugs": "cpu_meltdown spectre_v1 spectre_v2 spec_store_bypass l1tf mds swapgs taa mmio_stale_data retbleed bhi ibpb_no_ret spectre_v2_user its"
+  },
+  "cpu_topology": [
+    {
+      "cpu": "cpu0",
+      "physical_package_id": "0",
+      "core_id": "0",
+      "thread_siblings_list": "0",
+      "core_siblings_list": "0-3"
+    },
+    {
+      "cpu": "cpu1",
+      "physical_package_id": "0",
+      "core_id": "1",
+      "thread_siblings_list": "1",
+      "core_siblings_list": "0-3"
+    },
+    {
+      "cpu": "cpu2",
+      "physical_package_id": "0",
+      "core_id": "2",
+      "thread_siblings_list": "2",
+      "core_siblings_list": "0-3"
+    },
+    {
+      "cpu": "cpu3",
+      "physical_package_id": "0",
+      "core_id": "3",
+      "thread_siblings_list": "3",
+      "core_siblings_list": "0-3"
+    }
+  ],
+  "cache_topology": [
+    {
+      "cpu": "cpu0",
+      "index": "index0",
+      "level": "1",
+      "type": "Data",
+      "size": "32K",
+      "shared_cpu_list": "0-1",
+      "ways": "8",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu0",
+      "index": "index1",
+      "level": "1",
+      "type": "Instruction",
+      "size": "32K",
+      "shared_cpu_list": "0-1",
+      "ways": "8",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu0",
+      "index": "index2",
+      "level": "2",
+      "type": "Unified",
+      "size": "1024K",
+      "shared_cpu_list": "0-1",
+      "ways": "16",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu0",
+      "index": "index3",
+      "level": "3",
+      "type": "Unified",
+      "size": "39424K",
+      "shared_cpu_list": "0-3",
+      "ways": "11",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu1",
+      "index": "index0",
+      "level": "1",
+      "type": "Data",
+      "size": "32K",
+      "shared_cpu_list": "0-1",
+      "ways": "8",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu1",
+      "index": "index1",
+      "level": "1",
+      "type": "Instruction",
+      "size": "32K",
+      "shared_cpu_list": "0-1",
+      "ways": "8",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu1",
+      "index": "index2",
+      "level": "2",
+      "type": "Unified",
+      "size": "1024K",
+      "shared_cpu_list": "0-1",
+      "ways": "16",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu1",
+      "index": "index3",
+      "level": "3",
+      "type": "Unified",
+      "size": "39424K",
+      "shared_cpu_list": "0-3",
+      "ways": "11",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu2",
+      "index": "index0",
+      "level": "1",
+      "type": "Data",
+      "size": "32K",
+      "shared_cpu_list": "2-3",
+      "ways": "8",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu2",
+      "index": "index1",
+      "level": "1",
+      "type": "Instruction",
+      "size": "32K",
+      "shared_cpu_list": "2-3",
+      "ways": "8",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu2",
+      "index": "index2",
+      "level": "2",
+      "type": "Unified",
+      "size": "1024K",
+      "shared_cpu_list": "2-3",
+      "ways": "16",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu2",
+      "index": "index3",
+      "level": "3",
+      "type": "Unified",
+      "size": "39424K",
+      "shared_cpu_list": "0-3",
+      "ways": "11",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu3",
+      "index": "index0",
+      "level": "1",
+      "type": "Data",
+      "size": "32K",
+      "shared_cpu_list": "2-3",
+      "ways": "8",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu3",
+      "index": "index1",
+      "level": "1",
+      "type": "Instruction",
+      "size": "32K",
+      "shared_cpu_list": "2-3",
+      "ways": "8",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu3",
+      "index": "index2",
+      "level": "2",
+      "type": "Unified",
+      "size": "1024K",
+      "shared_cpu_list": "2-3",
+      "ways": "16",
+      "coherency_line_size": "64"
+    },
+    {
+      "cpu": "cpu3",
+      "index": "index3",
+      "level": "3",
+      "type": "Unified",
+      "size": "39424K",
+      "shared_cpu_list": "0-3",
+      "ways": "11",
+      "coherency_line_size": "64"
+    }
+  ],
+  "cpufreq_cpu0": "not exposed",
+  "dmi": {
+    "sys_vendor": "Cloud Hypervisor",
+    "product_name": "cloud-hypervisor",
+    "product_version": "",
+    "bios_vendor": "cloud-hypervisor",
+    "bios_version": "0"
+  },
+  "sys_hypervisor": "not present",
+  "vulnerabilities": {
+    "gather_data_sampling": "Not affected",
+    "ghostwrite": "Not affected",
+    "indirect_target_selection": "Mitigation: Aligned branch/return thunks",
+    "itlb_multihit": "Not affected",
+    "l1tf": "Mitigation: PTE Inversion",
+    "mds": "Mitigation: Clear CPU buffers; SMT Host state unknown",
+    "meltdown": "Mitigation: PTI",
+    "mmio_stale_data": "Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown",
+    "old_microcode": "Not affected",
+    "reg_file_data_sampling": "Not affected",
+    "retbleed": "Mitigation: IBRS",
+    "spec_rstack_overflow": "Not affected",
+    "spec_store_bypass": "Mitigation: Speculative Store Bypass disabled via prctl",
+    "spectre_v1": "Mitigation: usercopy/swapgs barriers and __user pointer sanitization",
+    "spectre_v2": "Mitigation: IBRS; IBPB: conditional; STIBP: disabled; RSB filling; PBRSB-eIBRS: Not affected; BHI: SW loop, KVM: SW loop",
+    "srbds": "Not affected",
+    "tsa": "Not affected",
+    "tsx_async_abort": "Mitigation: Clear CPU buffers; SMT Host state unknown",
+    "vmscape": "Not affected"
+  },
+  "microbenchmarks": {
+    "cpuid": {
+      "vendor": "GenuineIntel",
+      "brand": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "max_basic_leaf": "0xd",
+      "max_ext_leaf": "0x80000008",
+      "family": 6,
+      "model": 85,
+      "stepping": 3,
+      "hypervisor_bit": 1,
+      "hv_leaf_40000000": {
+        "eax": "0x40000010",
+        "ebx": "0x4b4d564b",
+        "ecx": "0x564b4d56",
+        "edx": "0x4d",
+        "signature": "KVMKVMKVM"
+      },
+      "hv_leaf_40000001": {
+        "eax": "0x100fefb",
+        "ebx": "0x0",
+        "ecx": "0x0",
+        "edx": "0x0"
+      },
+      "leaf_0b_smt": {
+        "shift": 0,
+        "logical": 1
+      },
+      "leaf_0b_core": {
+        "shift": 2,
+        "logical": 4
+      }
+    },
+    "syscalls": {
+      "getpid_raw_syscall": {
+        "n": 100000,
+        "unit": "ns",
+        "min": 802,
+        "p50": 816,
+        "p95": 907,
+        "p99": 953,
+        "max": 126128,
+        "mean": 875.75
+      },
+      "clock_gettime_vdso": {
+        "n": 100000,
+        "unit": "ns",
+        "min": 48,
+        "p50": 50,
+        "p95": 50,
+        "p99": 50,
+        "max": 36981,
+        "mean": 51.47
+      },
+      "clock_gettime_raw_syscall": {
+        "n": 100000,
+        "unit": "ns",
+        "min": 845,
+        "p50": 872,
+        "p95": 973,
+        "p99": 1051,
+        "max": 182700,
+        "mean": 940.75
+      },
+      "mmap_touch_munmap_4k": {
+        "n": 20000,
+        "unit": "ns",
+        "min": 7289,
+        "p50": 7771,
+        "p95": 13742,
+        "p99": 34363,
+        "max": 2296164,
+        "mean": 9073.14
+      },
+      "pipe_ping_pong_rtt": {
+        "n": 20000,
+        "unit": "ns",
+        "min": 5827,
+        "p50": 38910,
+        "p95": 59044,
+        "p99": 88535,
+        "max": 340652,
+        "mean": 41504.46
+      }
+    },
+    "cache_pointer_chase": [
+      {
+        "size_kib": 16,
+        "iters": 20000000,
+        "ns_per_access": 1.94
+      },
+      {
+        "size_kib": 32,
+        "iters": 20000000,
+        "ns_per_access": 1.94
+      },
+      {
+        "size_kib": 48,
+        "iters": 20000000,
+        "ns_per_access": 5.4
+      },
+      {
+        "size_kib": 64,
+        "iters": 20000000,
+        "ns_per_access": 5.4
+      },
+      {
+        "size_kib": 128,
+        "iters": 20000000,
+        "ns_per_access": 5.39
+      },
+      {
+        "size_kib": 256,
+        "iters": 20000000,
+        "ns_per_access": 5.43
+      },
+      {
+        "size_kib": 512,
+        "iters": 20000000,
+        "ns_per_access": 7.43
+      },
+      {
+        "size_kib": 1024,
+        "iters": 20000000,
+        "ns_per_access": 15.5
+      },
+      {
+        "size_kib": 2048,
+        "iters": 20000000,
+        "ns_per_access": 25.47
+      },
+      {
+        "size_kib": 4096,
+        "iters": 20000000,
+        "ns_per_access": 27.85
+      },
+      {
+        "size_kib": 8192,
+        "iters": 20000000,
+        "ns_per_access": 99.05
+      },
+      {
+        "size_kib": 16384,
+        "iters": 5000000,
+        "ns_per_access": 106.39
+      },
+      {
+        "size_kib": 32768,
+        "iters": 5000000,
+        "ns_per_access": 110.4
+      },
+      {
+        "size_kib": 65536,
+        "iters": 5000000,
+        "ns_per_access": 117.37
+      }
+    ],
+    "cpu_fp_scaling": [
+      {
+        "threads": 1,
+        "wall_s": 0.5288,
+        "agg_gflops": 2.27,
+        "per_thread_gflops": 2.27,
+        "sink": 3.7114852173508755e+26
+      },
+      {
+        "threads": 2,
+        "wall_s": 0.4686,
+        "agg_gflops": 5.12,
+        "per_thread_gflops": 2.56,
+        "sink": 7.422970434701751e+26
+      },
+      {
+        "threads": 4,
+        "wall_s": 0.4738,
+        "agg_gflops": 10.13,
+        "per_thread_gflops": 2.53,
+        "sink": 1.4845940869403502e+27
+      }
+    ],
+    "memory_copy_bandwidth": [
+      {
+        "threads": 1,
+        "array_mib": 256,
+        "reps": 8,
+        "wall_s": 0.4989,
+        "copy_rw_gib_s": 8.02
+      },
+      {
+        "threads": 2,
+        "array_mib": 256,
+        "reps": 8,
+        "wall_s": 0.275,
+        "copy_rw_gib_s": 14.55
+      },
+      {
+        "threads": 4,
+        "array_mib": 256,
+        "reps": 8,
+        "wall_s": 0.1972,
+        "copy_rw_gib_s": 20.28
+      }
+    ]
+  }
+}

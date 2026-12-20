@@ -1,0 +1,9 @@
+=== swapon --show ===
+NAME              TYPE SIZE USED PRIO
+/overlay/swapfile file   8G   0B   -2
+=== /proc/swaps ===
+Filename				Type		Size		Used		Priority
+/overlay/swapfile                       file		8388604		0		-2
+=== zram sysfs ===
+ls: cannot access '/sys/block/zram*': No such file or directory
+no zram devices

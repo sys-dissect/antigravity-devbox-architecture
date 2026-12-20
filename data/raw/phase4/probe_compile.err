@@ -1,0 +1,4 @@
+/home/antigravity/antigravity-devbox-architecture/scripts/phase4_storage_io.c: In function ‘main’:
+/home/antigravity/antigravity-devbox-architecture/scripts/phase4_storage_io.c:231:15: warning: ignoring return value of ‘pwrite’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+  231 |         (void)pwrite(fd, buf, 4096, off);
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~

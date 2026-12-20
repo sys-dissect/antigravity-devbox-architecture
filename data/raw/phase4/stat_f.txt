@@ -1,0 +1,36 @@
+=== / ===
+  File: "/"
+    ID: 39df2a8ac0b60790 Namelen: 255     Type: overlayfs
+Block size: 4096       Fundamental block size: 4096
+Blocks: Total: 25656558   Free: 23554131   Available: 22239315
+Inodes: Total: 6553600    Free: 6553141
+=== /overlay ===
+  File: "/overlay"
+    ID: 27d3342d116c7c6b Namelen: 255     Type: ext2/ext3
+Block size: 4096       Fundamental block size: 4096
+Blocks: Total: 25656558   Free: 23554131   Available: 22239315
+Inodes: Total: 6553600    Free: 6553141
+=== /home/antigravity ===
+  File: "/home/antigravity"
+    ID: 39df2a8ac0b60790 Namelen: 255     Type: overlayfs
+Block size: 4096       Fundamental block size: 4096
+Blocks: Total: 25656558   Free: 23554131   Available: 22239315
+Inodes: Total: 6553600    Free: 6553141
+=== /tmp ===
+  File: "/tmp"
+    ID: 39df2a8ac0b60790 Namelen: 255     Type: overlayfs
+Block size: 4096       Fundamental block size: 4096
+Blocks: Total: 25656558   Free: 23554131   Available: 22239315
+Inodes: Total: 6553600    Free: 6553141
+=== /dev/shm ===
+  File: "/dev/shm"
+    ID: 9ef01ac9b737afa2 Namelen: 255     Type: tmpfs
+Block size: 4096       Fundamental block size: 4096
+Blocks: Total: 2049359    Free: 2049359    Available: 2049359
+Inodes: Total: 2049359    Free: 2049358
+=== /.vm/virtiofs ===
+  File: "/.vm/virtiofs"
+    ID: 0        Namelen: 255     Type: fuseblk
+Block size: 4096       Fundamental block size: 4096
+Blocks: Total: 791622279  Free: 770326143  Available: 770322047
+Inodes: Total: 200270880  Free: 200170497

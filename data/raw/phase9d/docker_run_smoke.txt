@@ -1,0 +1,12 @@
+=== docker run --rm alpine uname -a ===
+Unable to find image 'alpine:latest' locally
+latest: Pulling from library/alpine
+da0a1c98e295: Pulling fs layer
+da0a1c98e295: Download complete
+da0a1c98e295: Pull complete
+19992df94a42: Download complete
+3110d30f97bb: Download complete
+Digest: sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
+Status: Downloaded newer image for alpine:latest
+Linux 0e2f85889ccb 6.18.65 #1-DevBox SMP PREEMPT_DYNAMIC @1795419406 x86_64 Linux
+exit_code=0

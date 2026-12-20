@@ -1,0 +1,16 @@
+{
+  "size_mib": 128,
+  "tmpfs_write_passes": {
+    "fresh_pass1_s": 0.6380, "fresh_pass1_mib_s": 200.63,
+    "overwrite_pass2_s": 0.0302, "overwrite_pass2_mib_s": 4232.27,
+    "overwrite_pass3_s": 0.0305, "overwrite_pass3_mib_s": 4202.94,
+    "warm_read_s": 0.0289, "warm_read_mib_s": 4433.93
+  },
+  "anon_mmap_fault_vs_warm": {
+    "stride_4k_touch_s": 0.0842, "stride_4k_touch_us_per_page": 2.57, "stride_4k_equiv_mib_s": 1519.37,
+    "memset_after_touch_s": 0.0199, "memset_after_touch_mib_s": 6444.94,
+    "memset_warm_repeat_s": 0.0200, "memset_warm_repeat_mib_s": 6393.65,
+    "cold_memset_pass1_s": 0.0909, "cold_memset_pass1_mib_s": 1408.47,
+    "cold_memset_pass2_s": 0.0202, "cold_memset_pass2_mib_s": 6340.60
+  }
+}

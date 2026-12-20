@@ -1,0 +1,5 @@
+dev	rotational	scheduler	nr_requests	max_hw_sectors_kb	max_sectors_kb	logical_block_size	physical_block_size	discard_max_bytes	write_cache	ro
+vda	1	[none]	128	2147483647	4096	512	512	2199023255040	write back	0
+pmem0	0			2147483647	4096	512	4096	0	write back	0
+loop0	0	[none]	128	1280	1280	512	512	4294966784	write through	1
+loop1	0	[none]	128	1280	1280	512	512	4294966784	write through	1

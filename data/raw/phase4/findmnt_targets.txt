@@ -1,0 +1,12 @@
+=== / ===
+/      overlay overlay rw,relatime,lowerdir=/mnt/lower,upperdir=/mnt/overlay/upper,workdir=/mnt/overlay/work,uuid=on
+=== /overlay ===
+/overlay /dev/vda ext4   rw,relatime,discard
+=== /home/antigravity ===
+/      overlay overlay rw,relatime,lowerdir=/mnt/lower,upperdir=/mnt/overlay/upper,workdir=/mnt/overlay/work,uuid=on
+=== /tmp ===
+/      overlay overlay rw,relatime,lowerdir=/mnt/lower,upperdir=/mnt/overlay/upper,workdir=/mnt/overlay/work,uuid=on
+=== /dev/shm ===
+/dev/shm tmpfs  tmpfs  rw,nosuid,nodev,relatime
+=== /.vm/virtiofs ===
+/.vm/virtiofs julesfs virtiofs rw,nosuid,nodev,relatime

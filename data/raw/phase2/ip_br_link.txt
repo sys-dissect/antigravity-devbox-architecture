@@ -1,0 +1,3 @@
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+enp0s3           UP             02:00:00:00:00:01 <BROADCAST,MULTICAST,UP,LOWER_UP> 
+sit0@NONE        DOWN           0.0.0.0 <NOARP> 

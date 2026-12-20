@@ -1,0 +1,23 @@
+=== /sys/block/vda/device ===
+/sys/devices/pci0000:00/0000:00:02.0/virtio1
+DRIVER=virtio_blk
+MODALIAS=virtio:d00000002v00001AF4
+queue/dax=0
+=== /sys/block/pmem0/device ===
+/sys/devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0/namespace0.0
+DEVTYPE=nd_namespace_io
+DRIVER=nd_pmem
+MODALIAS=nd:t4
+queue/dax=1
+=== /sys/class/dax ===
+ls: cannot access '/sys/class/dax': No such file or directory
+=== /sys/bus/nd ===
+total 0
+drwxr-xr-x 2 root root 0 Dec 20 18:51 .
+drwxr-xr-x 4 root root 0 Dec 20 17:54 ..
+lrwxrwxrwx 1 root root 0 Dec 20 17:54 btt0.0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0/btt0.0
+lrwxrwxrwx 1 root root 0 Dec 20 17:54 dax0.0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0/dax0.0
+lrwxrwxrwx 1 root root 0 Dec 20 17:54 namespace0.0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0/namespace0.0
+lrwxrwxrwx 1 root root 0 Dec 20 17:54 ndbus0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0
+lrwxrwxrwx 1 root root 0 Dec 20 17:54 pfn0.0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0/pfn0.0
+lrwxrwxrwx 1 root root 0 Dec 20 17:54 region0 -> ../../../devices/pci0000:00/0000:00:06.0/virtio5/ndbus0/region0

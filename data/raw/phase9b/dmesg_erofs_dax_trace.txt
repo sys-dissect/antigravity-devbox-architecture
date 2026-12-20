@@ -1,0 +1,47 @@
+[    3.133533] EXT4-fs (vda): mounted filesystem adef33c7-8af1-4774-80db-e0e0e18d2b65 r/w with ordered data mode. Quota mode: disabled.
+[    3.210386] Adding 8388604k swap on /mnt/overlay/swapfile.  Priority:-2 extents:11 across:9093116k Dsc
+[    3.445358] ------------[ cut here ]------------
+[    3.445532] WARNING: CPU: 1 PID: 1 at fs/dax.c:461 dax_insert_entry+0x382/0x390
+[    3.445711] CPU: 1 UID: 0 PID: 1 Comm: init Not tainted 6.18.65 #1-DevBox PREEMPT(none) 
+[    3.445894] Hardware name: Cloud Hypervisor cloud-hypervisor, BIOS 0 
+[    3.446033] RIP: 0010:dax_insert_entry+0x382/0x390
+[    3.446144] Code: 00 41 8b 4e 34 85 c9 0f 84 49 ff ff ff 0f 0b e9 42 ff ff ff 0f 0b e9 3b ff ff ff 31 f6 4c 89 ef e8 a3 10 68 00 e9 2c fd ff ff <0f> 0b e9 e7 fe ff ff 0f 1f 80 00 00 00 00 90 90 90 90 90 90 90 90
+[    3.446508] RSP: 0000:ffffc9000000fb58 EFLAGS: 00010082
+[    3.446618] RAX: ffffeafffa68b5c0 RBX: 0000000000000000 RCX: ffff8881007f2d38
+[    3.446837] RDX: ffff88811adc53c0 RSI: ffffc9000000fe10 RDI: ffffeafffa68b5c0
+[    3.446995] RBP: ffffc9000000fbb0 R08: 0000003ffe9a2d70 R09: 0000000000000000
+[    3.447153] R10: 0000000000000001 R11: ffff88810252a228 R12: 0000007ffd345ae1
+[    3.447308] R13: ffffc9000000fc58 R14: fffffffffffff000 R15: 0000007ffd345ae0
+[    3.447493] FS:  00007f794238d940(0000) GS:ffff8884ad086000(0000) knlGS:0000000000000000
+[    3.447699] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[    3.447865] CR2: 00007f79430b03f0 CR3: 000000010164a005 CR4: 0000000000370eb0
+[    3.448049] Call Trace:
+[    3.448111]  <TASK>
+[    3.448170]  dax_fault_iter+0x190/0x4a0
+[    3.448255]  dax_iomap_pte_fault+0x1ce/0x310
+[    3.448364]  dax_iomap_fault+0x3e/0x50
+[    3.448444]  erofs_dax_fault+0x1a/0x20
+[    3.448527]  __do_fault+0x33/0xd0
+[    3.448610]  __handle_mm_fault+0x10da/0x1ff0
+[    3.448720]  handle_mm_fault+0xce/0x240
+[    3.448821]  exc_page_fault+0x21b/0x750
+[    3.448909]  asm_exc_page_fault+0x2b/0x30
+[    3.448995] RIP: 0033:0x7f79436289bd
+[    3.449077] Code: 08 48 8b 85 68 ff ff ff 48 8b bd 60 ff ff ff 48 8b b5 58 ff ff ff 4c 89 f2 48 03 33 45 89 f7 48 c1 ea 20 48 89 b5 70 ff ff ff <0f> b7 04 50 48 8d 14 52 4c 8d 24 d7 25 ff 7f 00 00 4c 89 65 80 48
+[    3.449432] RSP: 002b:00007ffc855b2590 EFLAGS: 00010206
+[    3.449538] RAX: 00007f79430af8f6 RBX: 00007f79430ce110 RCX: 0000000000000012
+[    3.449692] RDX: 000000000000057d RSI: 00007f79433fb018 RDI: 00007f7943073dd0
+[    3.449865] RBP: 00007ffc855b26b0 R08: 00007f794360f7c0 R09: 00007f794339ecc0
+[    3.450022] R10: 00007f7942452340 R11: 00007f794360f7c0 R12: 00007f794308a4f8
+[    3.450180] R13: 00007f794360f7c0 R14: 0000057d00000001 R15: 0000000000000001
+[    3.450337]  </TASK>
+[    3.450391] ---[ end trace 0000000000000000 ]---
+[    3.470771] systemd[1]: systemd 255.4-1ubuntu8.18 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[    3.471542] systemd[1]: Detected virtualization kvm.
+[    3.471830] systemd[1]: Detected architecture x86-64.
+[    3.473101] systemd[1]: Hostname set to <devbox>.
+[    3.473661] systemd[1]: Initializing machine ID from random generator.
+[    3.631853] systemd[1]: Queued start job for default target multi-user.target.
+[    3.657542] systemd[1]: Created slice system-getty.slice - Slice /system/getty.
+[    3.659249] systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+[    3.660156] systemd[1]: Created slice system-serial\x2dgetty.slice - Slice /system/serial-getty.

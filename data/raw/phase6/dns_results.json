@@ -1,0 +1,68 @@
+[
+  {
+    "host": "example.com",
+    "ok": true,
+    "latency_ms": 3.31,
+    "ipv4": [
+      "104.20.23.154",
+      "172.66.147.243"
+    ],
+    "ipv6": [
+      "2606:4700:10::6814:179a",
+      "2606:4700:10::ac42:93f3"
+    ],
+    "any_synthetic_ipv4": false
+  },
+  {
+    "host": "github.com",
+    "ok": true,
+    "latency_ms": 1.18,
+    "ipv4": [
+      "57.155.223.240"
+    ],
+    "ipv6": [],
+    "any_synthetic_ipv4": false
+  },
+  {
+    "host": "api.github.com",
+    "ok": true,
+    "latency_ms": 2.6,
+    "ipv4": [
+      "20.205.243.168"
+    ],
+    "ipv6": [],
+    "any_synthetic_ipv4": false
+  },
+  {
+    "host": "pypi.org",
+    "ok": true,
+    "latency_ms": 0.75,
+    "ipv4": [
+      "151.101.0.223",
+      "151.101.128.223",
+      "151.101.192.223",
+      "151.101.64.223"
+    ],
+    "ipv6": [
+      "2a04:4e42:200::223",
+      "2a04:4e42:400::223",
+      "2a04:4e42:600::223",
+      "2a04:4e42::223"
+    ],
+    "any_synthetic_ipv4": false
+  },
+  {
+    "host": "cloudflare.com",
+    "ok": true,
+    "latency_ms": 0.53,
+    "ipv4": [
+      "104.16.132.229",
+      "104.16.133.229"
+    ],
+    "ipv6": [
+      "2606:4700::6810:84e5",
+      "2606:4700::6810:85e5"
+    ],
+    "any_synthetic_ipv4": false
+  }
+]

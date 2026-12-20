@@ -1,0 +1,26 @@
+{
+  "buffered_write_sweep": [
+    {"size_mib": 16, "write_only_s": 0.0262, "write_only_mib_s": 610.67, "fdatasync_s": 0.0139, "total_synced_s": 0.0401, "synced_mib_s": 399.48},
+    {"size_mib": 64, "write_only_s": 0.3434, "write_only_mib_s": 186.37, "fdatasync_s": 0.0239, "total_synced_s": 0.3673, "synced_mib_s": 174.25},
+    {"size_mib": 256, "write_only_s": 1.4580, "write_only_mib_s": 175.58, "fdatasync_s": 0.1778, "total_synced_s": 1.6358, "synced_mib_s": 156.50},
+    {"size_mib": 512, "write_only_s": 2.9162, "write_only_mib_s": 175.57, "fdatasync_s": 0.3848, "total_synced_s": 3.3011, "synced_mib_s": 155.10}
+  ],
+  "odirect_rand4k_read_qd": [
+    {"qd": 1, "total_ops": 2000, "wall_s": 0.8949, "iops": 2235, "p50_us": 402.13, "p99_us": 2372.86, "max_us": 4498.05},
+    {"qd": 4, "total_ops": 6000, "wall_s": 0.6121, "iops": 9802, "p50_us": 354.54, "p99_us": 759.66, "max_us": 3239.13},
+    {"qd": 16, "total_ops": 9600, "wall_s": 1.4958, "iops": 6418, "p50_us": 640.88, "p99_us": 22470.89, "max_us": 105215.98}
+  ],
+  "tmpfs_control": {
+    "path": "/dev/shm",
+    "size_mib": 128,
+    "seq_write_mib_s": 192.03,
+    "seq_read_mib_s": 4432.02,
+    "mmap_msync_4k": {"n": 1000, "min_us": 0.90, "p50_us": 2.75, "p95_us": 3.09, "p99_us": 4.36, "max_us": 45.92, "mean_us": 2.71}
+  },
+  "overlayfs_metadata_ops": {
+    "create_64b_close": {"n": 1000, "elapsed_s": 0.0606, "ops_per_s": 16500},
+    "stat": {"n": 1000, "elapsed_s": 0.0024, "ops_per_s": 421037},
+    "unlink": {"n": 1000, "elapsed_s": 0.0108, "ops_per_s": 92727},
+    "create_64b_fdatasync_unlink": {"n": 200, "elapsed_s": 1.0526, "ops_per_s": 190.0, "avg_ms": 5.26}
+  }
+}

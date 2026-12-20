@@ -1,0 +1,9 @@
+# OS / editor noise
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Temporary scratch outputs
+tmp/
+*.tmp

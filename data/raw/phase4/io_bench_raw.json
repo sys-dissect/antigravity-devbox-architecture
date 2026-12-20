@@ -1,0 +1,10 @@
+{
+  "probe_path": "/home/antigravity/antigravity-devbox-architecture",
+  "seq_write_buffered": {"size_mib": 256, "block_kib": 1024, "write_only_s": 1.7199, "write_only_mib_s": 148.84, "fdatasync_s": 0.4271, "total_synced_s": 2.1470, "synced_mib_s": 119.23},
+  "seq_read_cached": {"size_mib": 256, "block_kib": 1024, "elapsed_s": 0.0444, "mib_s": 5768.31},
+  "o_direct": {"supported": true, "size_mib": 128, "block_kib": 1024, "write_s": 0.5048, "write_mib_s": 253.54, "read_s": 0.1403, "read_mib_s": 912.18},
+  "rand4k_read_odirect_iops": 1851,
+  "rand4k_read_odirect_latency": {"n": 2000, "unit": "us", "min": 299.37, "p50": 452.79, "p95": 735.12, "p99": 1520.47, "max": 22943.54, "mean": 540.24},
+  "rand4k_pwrite_fdatasync_latency": {"n": 1000, "unit": "us", "min": 1098.48, "p50": 1476.32, "p95": 1990.60, "p99": 3707.86, "max": 28543.34, "mean": 1577.16},
+  "mmap_msync_4k_latency": {"n": 1000, "unit": "us", "min": 639.39, "p50": 1438.21, "p95": 1741.30, "p99": 2368.07, "max": 6251.59, "mean": 1470.55}
+}

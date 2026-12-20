@@ -1,0 +1,171 @@
+{
+  "phase": 4,
+  "topic": "storage_overlayfs_io",
+  "collected_at_utc": "2026-12-20T18:40:11.883379+00:00",
+  "df_inodes_raw": "Filesystem        Inodes  IUsed                IFree IUse% Mounted on\n/dev/vda         6553600    458              6553142    1% /overlay\noverlay          6553600    458              6553142    1% /\njulesfs        200270880 100383            200170497    1% /.vm/virtiofs\n/dev/loop0             -      - 18446744073709485173     - /mnt/disks/gcloud\n/dev/loop1             -      - 18446744073709536759     - /mnt/disks/antigravity_plugins",
+  "mounts": [
+    {
+      "queried_path": "/",
+      "target": "/",
+      "source": "overlay",
+      "fstype": "overlay",
+      "options": "rw,relatime,lowerdir=/mnt/lower,upperdir=/mnt/overlay/upper,workdir=/mnt/overlay/work,uuid=on"
+    },
+    {
+      "queried_path": "/overlay",
+      "target": "/overlay",
+      "source": "/dev/vda",
+      "fstype": "ext4",
+      "options": "rw,relatime,discard"
+    },
+    {
+      "queried_path": "/home/antigravity",
+      "target": "/",
+      "source": "overlay",
+      "fstype": "overlay",
+      "options": "rw,relatime,lowerdir=/mnt/lower,upperdir=/mnt/overlay/upper,workdir=/mnt/overlay/work,uuid=on"
+    },
+    {
+      "queried_path": "/tmp",
+      "target": "/",
+      "source": "overlay",
+      "fstype": "overlay",
+      "options": "rw,relatime,lowerdir=/mnt/lower,upperdir=/mnt/overlay/upper,workdir=/mnt/overlay/work,uuid=on"
+    },
+    {
+      "queried_path": "/dev/shm",
+      "target": "/dev/shm",
+      "source": "tmpfs",
+      "fstype": "tmpfs",
+      "options": "rw,nosuid,nodev,relatime"
+    },
+    {
+      "queried_path": "/.vm/virtiofs",
+      "target": "/.vm/virtiofs",
+      "source": "julesfs",
+      "fstype": "virtiofs",
+      "options": "rw,nosuid,nodev,relatime"
+    }
+  ],
+  "block_devices": [
+    {
+      "dev": "vda",
+      "rotational": "1",
+      "scheduler": "[none]",
+      "nr_requests": "128",
+      "max_hw_sectors_kb": "2147483647",
+      "max_sectors_kb": "4096",
+      "logical_block_size": "512",
+      "physical_block_size": "512",
+      "discard_max_bytes": "2199023255040",
+      "write_cache": "write back",
+      "ro": "0"
+    },
+    {
+      "dev": "pmem0",
+      "rotational": "0",
+      "scheduler": "",
+      "nr_requests": "",
+      "max_hw_sectors_kb": "2147483647",
+      "max_sectors_kb": "4096",
+      "logical_block_size": "512",
+      "physical_block_size": "4096",
+      "discard_max_bytes": "0",
+      "write_cache": "write back",
+      "ro": "0"
+    },
+    {
+      "dev": "loop0",
+      "rotational": "0",
+      "scheduler": "[none]",
+      "nr_requests": "128",
+      "max_hw_sectors_kb": "1280",
+      "max_sectors_kb": "1280",
+      "logical_block_size": "512",
+      "physical_block_size": "512",
+      "discard_max_bytes": "4294966784",
+      "write_cache": "write through",
+      "ro": "1"
+    },
+    {
+      "dev": "loop1",
+      "rotational": "0",
+      "scheduler": "[none]",
+      "nr_requests": "128",
+      "max_hw_sectors_kb": "1280",
+      "max_sectors_kb": "1280",
+      "logical_block_size": "512",
+      "physical_block_size": "512",
+      "discard_max_bytes": "4294966784",
+      "write_cache": "write through",
+      "ro": "1"
+    }
+  ],
+  "filesystems_subset": [
+    "ext4",
+    "\tfuseblk",
+    "nodev\tfuse",
+    "nodev\tfusectl",
+    "nodev\tvirtiofs",
+    "nodev\toverlay",
+    "\terofs"
+  ],
+  "io_benchmarks": {
+    "probe_path": "/home/antigravity/antigravity-devbox-architecture",
+    "seq_write_buffered": {
+      "size_mib": 256,
+      "block_kib": 1024,
+      "write_only_s": 1.7199,
+      "write_only_mib_s": 148.84,
+      "fdatasync_s": 0.4271,
+      "total_synced_s": 2.147,
+      "synced_mib_s": 119.23
+    },
+    "seq_read_cached": {
+      "size_mib": 256,
+      "block_kib": 1024,
+      "elapsed_s": 0.0444,
+      "mib_s": 5768.31
+    },
+    "o_direct": {
+      "supported": true,
+      "size_mib": 128,
+      "block_kib": 1024,
+      "write_s": 0.5048,
+      "write_mib_s": 253.54,
+      "read_s": 0.1403,
+      "read_mib_s": 912.18
+    },
+    "rand4k_read_odirect_iops": 1851,
+    "rand4k_read_odirect_latency": {
+      "n": 2000,
+      "unit": "us",
+      "min": 299.37,
+      "p50": 452.79,
+      "p95": 735.12,
+      "p99": 1520.47,
+      "max": 22943.54,
+      "mean": 540.24
+    },
+    "rand4k_pwrite_fdatasync_latency": {
+      "n": 1000,
+      "unit": "us",
+      "min": 1098.48,
+      "p50": 1476.32,
+      "p95": 1990.6,
+      "p99": 3707.86,
+      "max": 28543.34,
+      "mean": 1577.16
+    },
+    "mmap_msync_4k_latency": {
+      "n": 1000,
+      "unit": "us",
+      "min": 639.39,
+      "p50": 1438.21,
+      "p95": 1741.3,
+      "p99": 2368.07,
+      "max": 6251.59,
+      "mean": 1470.55
+    }
+  }
+}

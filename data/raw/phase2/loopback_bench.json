@@ -1,0 +1,19 @@
+{
+  "rtt": {
+    "iterations": 1000,
+    "min_us": 37.41,
+    "p50_us": 54.33,
+    "p95_us": 89.97,
+    "p99_us": 132.91,
+    "max_us": 238.03,
+    "mean_us": 59.31
+  },
+  "throughput": {
+    "total_mib": 512,
+    "chunk_kib": 64,
+    "bytes_transferred": 536870912,
+    "elapsed_s": 0.3029,
+    "throughput_gib_s": 1.65,
+    "throughput_gbps": 14.18
+  }
+}

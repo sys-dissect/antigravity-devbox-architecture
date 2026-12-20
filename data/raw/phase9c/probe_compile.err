@@ -1,0 +1,4 @@
+/home/antigravity/antigravity-devbox-architecture/scripts/phase9c_final_probes.c: In function ‘read_smaps_anon_huge’:
+/home/antigravity/antigravity-devbox-architecture/scripts/phase9c_final_probes.c:217:61: warning: unused parameter ‘end’ [-Wunused-parameter]
+  217 | static void read_smaps_anon_huge(uintptr_t start, uintptr_t end, long *size_kb, long *rss_kb, long *thp_kb) {
+      |                                                   ~~~~~~~~~~^~~
