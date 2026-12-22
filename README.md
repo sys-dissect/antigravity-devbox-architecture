@@ -1,6 +1,6 @@
 # antigravity-devbox-architecture
 
-Incremental empirical profile of the user-space runtime environment in the Antigravity remote workspace (`devbox`), measured `2026-12-20` across Phases 1–9d.
+Incremental empirical profile of the user-space runtime environment in the Antigravity remote workspace (`devbox`), measured `2026-12-20` across Phases 1–9d, with Phase 12 cross-session verification `2026-12-22`.
 
 | Runtime | Hypervisor / Bus | CPU / RAM / Swap | Kernel | Egress / TLS | Docker `overlayfs` | Measured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -39,6 +39,7 @@ antigravity-devbox-architecture/
 ├── COMPARISON_JULES.md             # Full side-by-side delta vs. google-jules-sandbox-architecture
 ├── COMPARISON_TOOLCHAINS.md        # Version-by-version toolchain diff vs. Jules
 ├── COMPARISON_MATRIX.md            # Cross-platform matrix vs. sys-dissect siblings
+├── PHASES.md                       # Phase 1-10 measurement detail
 ├── PHASE12.md                      # Cross-session and pause/resume verification
 ├── BINARIES.md                     # Guest binaries appendix & operator follow-up checks
 ├── DEFENSIVE_REVIEW.md             # Defensive posture review & hardening recipe
