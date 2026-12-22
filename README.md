@@ -38,6 +38,7 @@ antigravity-devbox-architecture/
 ├── COMPARISON_JULES.md             # Full side-by-side delta vs. google-jules-sandbox-architecture
 ├── COMPARISON_TOOLCHAINS.md        # Version-by-version toolchain diff vs. Jules
 ├── COMPARISON_MATRIX.md            # Cross-platform matrix vs. sys-dissect siblings
+├── PHASE12.md                      # Cross-session and pause/resume verification
 ├── BINARIES.md                     # Guest binaries appendix & operator follow-up checks
 ├── DEFENSIVE_REVIEW.md             # Defensive posture review & hardening recipe
 ├── METHODOLOGY.md                  # Provenance grading, exclusions, caveats & scrubbing
@@ -841,7 +842,7 @@ Reproduce:
 
 ### Remaining Optional / `NOT MEASURED` Items
 - Cross-pause/resume continuity test (`date -u`, `/proc/uptime`, NTP skew before/after a live conversation pause).
-- Non-NULL `open_by_handle_at` permission check (Phase 9d returned `EFAULT` on `NULL` inputs; `perf_event_open` subsequently verified `EACCES`, see `BINARIES.md`).
+- `open_by_handle_at` verified Phase 12: `EPERM` user / `ESTALE` root (see `PHASE12.md`).
 
 ## License & Cite This
 
