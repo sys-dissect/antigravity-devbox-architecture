@@ -17,12 +17,14 @@ Incremental empirical profile of the user-space runtime environment in the Antig
 - Docker `overlayfs` (`runc 1.5.3`) works out of the box; unprivileged `user_ns` works.
 - Plugin-brokered `gcloud-wrapper` auth guard blocks terminal login; `agy-browser-companion-wrapper` preview is gateway-peer-allowlisted and view-only by default.
 - Guest is wide open by design (passwordless sudo, docker group, no seccomp/AppArmor, KASLR off); the VM boundary is the security boundary.
+- Phase 12 (2026-12-22): `jules-rootCA.crt` regenerated per session; VM fork/resume reproduced (`uptime -s` +26m32s, identical `boot_id`, `crng reseeded due to virtual machine fork`); boot 5.935s; `docker0` MTU 1500 vs `enp0s3` 1460 mismatch. Detail: [`PHASE12.md`](PHASE12.md).
 
 ## Documentation Index
 
 - [`COMPARISON_JULES.md`](COMPARISON_JULES.md) — Full side-by-side delta vs. `sys-dissect/google-jules-sandbox-architecture` (`5b78e8b`)
 - [`COMPARISON_TOOLCHAINS.md`](COMPARISON_TOOLCHAINS.md) — Exact version-by-version diff of `/opt/environment_summary.sh` toolchains vs. Jules
 - [`COMPARISON_MATRIX.md`](COMPARISON_MATRIX.md) — Cross-platform matrix vs. all 8 `sys-dissect` sibling teardowns
+- [`PHASE12.md`](PHASE12.md) — Cross-session CA regeneration, fork/resume CRNG, docker MTU
 - [`DEFENSIVE_REVIEW.md`](DEFENSIVE_REVIEW.md) — Evidence-graded defensive posture review and inner-container hardening recipe
 - [`BINARIES.md`](BINARIES.md) — Static analysis of guest binaries (cmdlauncher, wrappers) and operator terminal follow-up checks
 - [`METHODOLOGY.md`](METHODOLOGY.md) — Provenance rules, limitations, negative results, and scrubbing policy
@@ -832,6 +834,7 @@ Reproduce:
 - [`COMPARISON_JULES.md`](COMPARISON_JULES.md) — Full 6-section comparison vs. `google-jules-sandbox-architecture` (`5b78e8b`)
 - [`COMPARISON_TOOLCHAINS.md`](COMPARISON_TOOLCHAINS.md) — Exact `/opt/environment_summary.sh` diff (`2026-03` vs `2026-11`), backed by [`data/raw/environment_summary.txt`](data/raw/environment_summary.txt)
 - [`COMPARISON_MATRIX.md`](COMPARISON_MATRIX.md) — Cross-platform matrix vs. all 8 `sys-dissect` sibling teardowns
+- [`PHASE12.md`](PHASE12.md) — Cross-session CA regeneration, fork/resume CRNG, docker MTU
 - [`DEFENSIVE_REVIEW.md`](DEFENSIVE_REVIEW.md) — Evidence-graded defensive review & inner-container hardening recipe
 - [`METHODOLOGY.md`](METHODOLOGY.md) — Provenance rules, deliberate exclusions, limitations, and negative results
 - [`CITATION.cff`](CITATION.cff), [`LICENSE`](LICENSE) (MIT), and [`scripts/check_scrub.sh`](scripts/check_scrub.sh)
